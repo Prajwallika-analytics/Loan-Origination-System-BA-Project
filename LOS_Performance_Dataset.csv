@@ -1,0 +1,1001 @@
+Date,Quarter,Branch,Loan_Type,Risk_Grade,Channel,Loan_Officer,Loan_Amount,Credit_Score,Annual_Income,Processing_Days,Status,Loan_Officer_Score,Customer_Satisfaction,Processing_Cost,SLA_Met,Interest_Rate,Monthly_Payment
+2023-01-01,Q1-2024,Phoenix,Personal Loan,A,Branch,Sarah Chen,94320,836,83416,15,Approved,3.5,2.9,522.34,No,9.73,764.78
+2023-01-02,Q1-2024,New York,Personal Loan,E,Online Portal,James Carter,283264,637,120496,7,Under Review,4.8,4.6,200.0,No,10.51,2480.92
+2023-01-03,Q1-2023,Chicago,Mortgage,D,Branch,Sarah Chen,55803,803,133786,21,Declined,4.1,4.3,692.02,No,10.35,481.3
+2023-01-04,Q2-2023,New York,Mortgage,C,Online Portal,Maria Lopez,437513,665,52947,2,Approved,3.3,2.5,57.47,Yes,12.34,4499.09
+2023-01-05,Q3-2023,New York,Credit Card,E,Branch,Maria Lopez,440865,520,179440,22,Declined,4.7,3.7,573.91,No,12.59,4625.41
+2023-01-06,Q1-2024,Houston,Credit Card,B,Branch,Sarah Chen,484611,716,29014,15,Approved,4.3,4.0,393.69,No,23.47,9478.18
+2023-01-07,Q3-2023,Los Angeles,Mortgage,A,Online Portal,Sarah Chen,270173,836,60613,4,Approved,4.0,4.2,120.52,Yes,15.4,3467.22
+2023-01-08,Q1-2024,Houston,Personal Loan,B,Mobile App,James Carter,260233,635,48423,4,Approved,4.8,4.4,113.86,Yes,23.18,5026.83
+2023-01-09,Q3-2023,New York,Business Loan,A,Mobile App,Robert Patel,91568,471,224093,3,Pending,4.2,3.2,75.2,Yes,12.24,933.99
+2023-01-10,Q4-2024,Chicago,Personal Loan,C,Branch,Maria Lopez,486378,345,105279,17,Approved,4.5,3.2,509.77,No,20.52,8317.06
+2023-01-11,Q1-2024,New York,Mortgage,A,Online Portal,David Kim,172668,720,248156,4,Approved,3.0,3.9,125.67,Yes,9.24,1329.54
+2023-01-12,Q2-2024,Houston,Credit Card,A,Online Portal,Maria Lopez,248037,588,47899,2,Approved,4.0,2.8,62.01,Yes,12.92,2670.53
+2023-01-13,Q3-2023,Chicago,Credit Card,B,Online Portal,Robert Patel,256295,794,124451,3,Approved,3.1,2.8,87.12,Yes,10.77,2300.25
+2023-01-14,Q3-2024,Houston,Personal Loan,D,Branch,David Kim,202576,765,239044,23,Declined,3.2,4.0,774.3,No,14.81,2500.13
+2023-01-15,Q4-2023,New York,Mortgage,C,Mobile App,Maria Lopez,203942,837,245874,5,Approved,3.8,3.4,153.64,Yes,7.53,1279.74
+2023-01-16,Q1-2023,Phoenix,Mortgage,D,Online Portal,James Carter,65696,640,92913,8,Declined,4.2,3.1,275.99,No,9.49,519.55
+2023-01-17,Q1-2023,Houston,Auto Loan,B,Mobile App,Maria Lopez,454415,746,155917,4,Pending,3.4,3.1,102.14,Yes,11.19,4237.42
+2023-01-18,Q3-2024,Phoenix,Personal Loan,B,Online Portal,Robert Patel,96139,319,57507,2,Approved,3.2,3.9,56.17,Yes,10.77,862.85
+2023-01-19,Q2-2023,New York,Mortgage,B,Online Portal,Maria Lopez,447924,323,67942,4,Pending,3.7,4.7,125.44,Yes,23.85,8902.49
+2023-01-20,Q2-2023,New York,Business Loan,B,Branch,Robert Patel,380372,709,197790,14,Approved,4.3,3.9,478.03,No,11.48,3638.89
+2023-01-21,Q2-2024,Los Angeles,Personal Loan,A,Branch,Maria Lopez,368645,461,160554,16,Approved,4.5,2.9,415.38,No,18.94,5818.45
+2023-01-22,Q3-2023,New York,Business Loan,A,Branch,Maria Lopez,380901,341,143627,14,Approved,3.7,4.6,466.61,No,18.92,6005.54
+2023-01-23,Q3-2023,Los Angeles,Mortgage,C,Online Portal,Maria Lopez,271391,374,76606,3,Approved,4.6,4.0,87.8,Yes,17.34,3921.6
+2023-01-24,Q4-2023,Los Angeles,Personal Loan,B,Branch,Sarah Chen,103702,807,217956,15,Approved,4.4,4.6,496.98,No,20.03,1730.96
+2023-01-25,Q2-2023,Phoenix,Credit Card,A,Mobile App,James Carter,226971,796,32963,3,Approved,4.7,3.8,85.37,Yes,6.25,1182.14
+2023-01-26,Q2-2023,Chicago,Credit Card,B,Online Portal,Sarah Chen,113201,388,142370,3,Approved,3.4,4.9,98.26,Yes,20.0,1886.68
+2023-01-27,Q1-2024,Los Angeles,Auto Loan,D,Branch,Maria Lopez,292373,636,46332,21,Under Review,3.2,3.0,637.25,No,23.73,5781.68
+2023-01-28,Q3-2024,Phoenix,Credit Card,B,Branch,James Carter,362056,545,36643,16,Approved,3.3,4.9,558.37,No,23.28,7023.89
+2023-01-29,Q2-2023,Chicago,Auto Loan,A,Branch,Sarah Chen,108844,658,226067,14,Approved,3.0,2.5,432.15,No,16.85,1528.35
+2023-01-30,Q3-2023,Houston,Mortgage,A,Online Portal,Maria Lopez,129531,435,209518,4,Approved,3.0,2.9,129.5,Yes,17.87,1928.93
+2023-01-31,Q2-2024,Houston,Mortgage,B,Online Portal,Maria Lopez,468209,565,144776,4,Approved,3.8,3.9,134.99,Yes,23.05,8993.51
+2023-02-01,Q1-2024,Houston,Mortgage,A,Online Portal,James Carter,49859,468,151293,2,Approved,3.5,2.7,50.97,Yes,4.6,191.13
+2023-02-02,Q4-2023,Houston,Credit Card,C,Online Portal,James Carter,266067,545,27313,2,Declined,4.5,2.9,69.08,Yes,4.69,1039.88
+2023-02-03,Q2-2023,Los Angeles,Credit Card,C,Online Portal,Maria Lopez,407317,776,67663,4,Declined,4.0,2.7,114.55,Yes,14.56,4942.11
+2023-02-04,Q2-2024,Houston,Business Loan,D,Mobile App,Robert Patel,245777,365,202624,9,Declined,4.0,3.8,260.22,No,19.92,4079.9
+2023-02-05,Q1-2024,New York,Auto Loan,A,Online Portal,David Kim,391294,565,52340,3,Approved,4.1,3.1,78.9,Yes,20.77,6772.65
+2023-02-06,Q2-2024,Los Angeles,Credit Card,A,Online Portal,James Carter,166933,518,86409,3,Approved,3.7,4.2,104.74,Yes,17.77,2472.0
+2023-02-07,Q1-2024,Chicago,Credit Card,B,Branch,James Carter,343011,442,117955,17,Approved,3.2,4.1,429.05,No,6.54,1869.41
+2023-02-08,Q2-2024,Chicago,Business Loan,A,Online Portal,Robert Patel,446999,797,226257,2,Approved,3.7,4.5,68.94,Yes,6.05,2253.62
+2023-02-09,Q2-2024,Chicago,Credit Card,B,Mobile App,Robert Patel,360733,730,125722,4,Approved,4.1,4.6,108.98,Yes,22.09,6640.49
+2023-02-10,Q4-2023,Chicago,Credit Card,B,Online Portal,James Carter,218326,625,78608,5,Approved,3.5,3.4,160.92,Yes,9.16,1666.56
+2023-02-11,Q4-2023,Los Angeles,Business Loan,C,Online Portal,David Kim,498554,407,102290,2,Approved,3.7,3.4,69.59,Yes,13.08,5434.24
+2023-02-12,Q2-2024,Houston,Mortgage,D,Partner Referral,David Kim,199397,688,56038,13,Under Review,4.2,4.1,393.1,No,9.25,1537.02
+2023-02-13,Q1-2024,Chicago,Personal Loan,A,Partner Referral,Robert Patel,215162,649,104077,9,Approved,3.7,4.0,289.78,No,14.16,2538.91
+2023-02-14,Q2-2024,Phoenix,Business Loan,B,Partner Referral,James Carter,400984,761,66971,8,Approved,4.2,5.0,232.6,No,4.97,1660.74
+2023-02-15,Q3-2024,New York,Mortgage,D,Branch,Sarah Chen,32791,484,219401,20,Approved,3.6,4.0,529.06,No,17.8,486.4
+2023-02-16,Q3-2024,Houston,Business Loan,B,Mobile App,Robert Patel,54589,439,119503,5,Approved,3.6,4.7,139.98,Yes,19.45,884.8
+2023-02-17,Q4-2023,Phoenix,Mortgage,D,Mobile App,David Kim,392714,589,201361,11,Declined,3.7,4.7,289.89,No,8.92,2919.17
+2023-02-18,Q2-2023,Chicago,Mortgage,A,Partner Referral,James Carter,89387,444,146337,7,Approved,4.2,4.4,234.56,No,13.2,983.26
+2023-02-19,Q4-2023,Houston,Personal Loan,B,Online Portal,Robert Patel,31756,824,141855,4,Approved,3.3,4.0,135.46,Yes,23.3,616.6
+2023-02-20,Q3-2023,Chicago,Credit Card,A,Mobile App,James Carter,92808,738,171379,3,Pending,4.3,3.9,92.01,Yes,11.3,873.94
+2023-02-21,Q2-2023,Chicago,Credit Card,E,Online Portal,David Kim,71053,566,236870,8,Declined,3.8,2.9,276.91,No,10.99,650.73
+2023-02-22,Q2-2024,Los Angeles,Mortgage,A,Mobile App,David Kim,305379,510,69281,5,Approved,4.6,3.0,133.19,Yes,11.08,2819.67
+2023-02-23,Q1-2024,New York,Mortgage,C,Online Portal,James Carter,70810,793,236931,3,Approved,3.1,2.9,91.65,Yes,6.41,378.24
+2023-02-24,Q2-2023,New York,Auto Loan,A,Branch,David Kim,487243,620,188202,15,Approved,4.5,4.3,486.94,No,11.93,4844.01
+2023-02-25,Q2-2024,Houston,Business Loan,B,Branch,Robert Patel,404257,360,193586,14,Approved,3.9,4.2,396.62,No,16.35,5508.0
+2023-02-26,Q1-2024,Phoenix,Auto Loan,B,Online Portal,Sarah Chen,36491,320,47639,4,Approved,4.4,3.1,105.76,Yes,17.65,536.72
+2023-02-27,Q2-2024,New York,Business Loan,A,Branch,David Kim,448663,764,103154,15,Approved,3.9,4.6,516.85,No,11.87,4438.02
+2023-02-28,Q2-2023,Chicago,Personal Loan,C,Online Portal,Robert Patel,135107,714,246815,5,Approved,4.7,4.3,158.19,Yes,15.39,1732.75
+2023-03-01,Q4-2024,New York,Business Loan,B,Online Portal,David Kim,447342,638,176135,4,Approved,4.3,3.5,110.31,Yes,17.28,6441.72
+2023-03-02,Q1-2023,New York,Personal Loan,A,Partner Referral,James Carter,327865,408,213232,7,Approved,4.8,3.7,197.31,No,21.29,5816.87
+2023-03-03,Q4-2023,Chicago,Mortgage,A,Online Portal,James Carter,288595,464,135332,4,Approved,3.1,4.1,126.61,Yes,18.74,4506.89
+2023-03-04,Q2-2024,Chicago,Business Loan,A,Mobile App,David Kim,445438,638,207598,4,Approved,4.3,2.7,112.72,Yes,20.22,7505.63
+2023-03-05,Q4-2024,Phoenix,Credit Card,A,Online Portal,Sarah Chen,28886,752,184381,4,Approved,4.3,4.6,132.6,Yes,16.53,397.9
+2023-03-06,Q1-2024,Phoenix,Business Loan,B,Partner Referral,Robert Patel,473581,560,178255,7,Approved,3.1,4.1,244.99,No,7.16,2825.7
+2023-03-07,Q3-2023,Los Angeles,Credit Card,B,Mobile App,David Kim,71228,383,213856,5,Approved,3.0,2.9,167.03,Yes,19.63,1165.17
+2023-03-08,Q3-2024,Los Angeles,Auto Loan,B,Branch,Sarah Chen,310953,502,193807,14,Approved,4.4,3.5,482.92,No,16.69,4324.84
+2023-03-09,Q4-2024,Los Angeles,Business Loan,A,Online Portal,Sarah Chen,228529,450,153323,2,Approved,5.0,3.1,69.5,Yes,11.22,2136.75
+2023-03-10,Q1-2024,Chicago,Personal Loan,B,Online Portal,James Carter,23058,537,214132,5,Pending,4.7,2.6,151.0,Yes,21.54,413.89
+2023-03-11,Q1-2024,Los Angeles,Personal Loan,B,Partner Referral,Sarah Chen,318919,707,64682,8,Approved,4.1,2.8,220.16,No,13.65,3627.7
+2023-03-12,Q3-2024,Phoenix,Auto Loan,D,Online Portal,Sarah Chen,430609,427,208554,12,Under Review,4.0,3.7,309.0,No,9.3,3337.22
+2023-03-13,Q3-2024,Houston,Credit Card,C,Branch,Maria Lopez,118781,785,120785,14,Approved,3.5,3.2,355.69,No,4.17,412.76
+2023-03-14,Q3-2024,New York,Business Loan,C,Online Portal,David Kim,71912,714,212325,3,Approved,4.7,4.7,89.51,Yes,17.57,1052.91
+2023-03-15,Q1-2024,Phoenix,Credit Card,B,Partner Referral,Maria Lopez,203429,775,133768,8,Approved,3.4,3.4,257.95,No,11.9,2017.34
+2023-03-16,Q3-2023,Phoenix,Business Loan,C,Partner Referral,David Kim,347522,561,143030,8,Under Review,3.8,3.3,266.53,No,10.53,3049.51
+2023-03-17,Q3-2024,Chicago,Auto Loan,B,Branch,Sarah Chen,259447,336,101071,13,Approved,4.2,3.6,386.52,No,15.77,3409.57
+2023-03-18,Q1-2024,Houston,Business Loan,A,Online Portal,Sarah Chen,147918,769,74028,2,Approved,4.6,4.5,51.42,Yes,20.06,2472.7
+2023-03-19,Q1-2024,Phoenix,Auto Loan,A,Online Portal,Sarah Chen,157719,308,156283,5,Approved,3.1,4.9,168.96,Yes,22.6,2970.37
+2023-03-20,Q4-2024,New York,Auto Loan,A,Branch,Sarah Chen,13244,705,109068,14,Approved,4.2,2.7,401.98,No,7.89,87.08
+2023-03-21,Q2-2024,Houston,Personal Loan,B,Online Portal,Sarah Chen,269660,423,72425,1,Approved,4.3,3.7,25.86,Yes,17.62,3959.51
+2023-03-22,Q1-2023,Los Angeles,Business Loan,B,Partner Referral,Sarah Chen,358116,788,202619,8,Approved,4.1,2.7,229.09,No,11.32,3378.23
+2023-03-23,Q1-2024,New York,Personal Loan,A,Mobile App,James Carter,97408,511,237957,3,Approved,4.3,2.9,95.63,Yes,12.4,1006.55
+2023-03-24,Q2-2023,Phoenix,Credit Card,C,Branch,James Carter,133225,554,106174,16,Under Review,3.2,4.3,448.72,No,18.03,2001.71
+2023-03-25,Q1-2023,Houston,Mortgage,E,Branch,James Carter,370584,813,121814,18,Under Review,3.0,4.5,604.13,No,7.85,2424.24
+2023-03-26,Q4-2024,New York,Credit Card,A,Partner Referral,James Carter,182059,321,158893,5,Approved,3.7,2.9,128.3,Yes,19.09,2896.26
+2023-03-27,Q4-2023,Houston,Credit Card,A,Branch,Sarah Chen,296792,483,115401,14,Approved,4.8,2.6,377.7,No,12.57,3108.9
+2023-03-28,Q4-2023,Phoenix,Auto Loan,C,Mobile App,James Carter,258379,746,214768,5,Approved,3.3,4.7,146.83,Yes,23.34,5025.47
+2023-03-29,Q2-2023,Chicago,Business Loan,B,Branch,Robert Patel,143246,502,80374,16,Approved,3.8,2.7,429.98,No,5.06,604.02
+2023-03-30,Q1-2023,Los Angeles,Personal Loan,A,Online Portal,Robert Patel,404033,681,33682,2,Approved,3.4,3.6,61.8,Yes,8.49,2858.53
+2023-03-31,Q2-2023,New York,Mortgage,C,Partner Referral,Robert Patel,67450,538,231602,8,Approved,4.9,4.7,210.03,No,5.77,324.32
+2023-04-01,Q4-2024,Phoenix,Personal Loan,A,Mobile App,James Carter,406589,337,82115,4,Approved,4.4,4.5,103.13,Yes,6.02,2039.72
+2023-04-02,Q3-2024,New York,Personal Loan,B,Mobile App,Robert Patel,373715,725,206154,3,Approved,4.2,4.2,79.92,Yes,6.27,1952.66
+2023-04-03,Q3-2023,Houston,Personal Loan,B,Online Portal,Maria Lopez,116648,685,175637,2,Pending,4.6,2.9,51.45,Yes,19.34,1879.98
+2023-04-04,Q3-2024,Los Angeles,Mortgage,B,Mobile App,Robert Patel,114315,402,171516,3,Approved,4.6,2.5,98.82,Yes,14.59,1389.88
+2023-04-05,Q2-2024,Phoenix,Business Loan,C,Online Portal,Maria Lopez,91740,493,109822,3,Approved,4.6,4.8,91.0,Yes,16.86,1288.95
+2023-04-06,Q4-2023,Chicago,Auto Loan,D,Mobile App,Robert Patel,287917,808,66803,11,Declined,3.5,3.9,317.44,No,11.16,2677.63
+2023-04-07,Q4-2024,Houston,Auto Loan,D,Online Portal,David Kim,167917,383,31804,10,Approved,4.9,3.5,309.7,No,7.7,1077.47
+2023-04-08,Q3-2024,Houston,Business Loan,B,Mobile App,David Kim,441834,326,121613,5,Approved,4.5,3.8,134.71,Yes,22.62,8328.57
+2023-04-09,Q3-2024,Chicago,Mortgage,C,Online Portal,James Carter,284753,409,36811,2,Declined,4.1,2.8,66.62,Yes,12.3,2918.72
+2023-04-10,Q2-2024,Los Angeles,Auto Loan,A,Partner Referral,James Carter,293212,646,96276,5,Approved,3.2,2.8,151.72,Yes,7.9,1930.31
+2023-04-11,Q1-2023,Chicago,Personal Loan,C,Online Portal,Sarah Chen,373531,704,232121,5,Approved,4.9,5.0,134.97,Yes,11.66,3629.48
+2023-04-12,Q4-2023,Chicago,Personal Loan,B,Branch,James Carter,77218,455,226558,16,Approved,4.3,4.4,549.47,No,13.5,868.7
+2023-04-13,Q4-2024,Phoenix,Personal Loan,A,Online Portal,James Carter,98038,644,219235,2,Approved,3.4,2.8,62.39,Yes,7.17,585.78
+2023-04-14,Q2-2023,Chicago,Auto Loan,D,Mobile App,James Carter,399130,585,35447,11,Declined,4.9,4.0,382.73,No,22.1,7350.64
+2023-04-15,Q2-2024,New York,Mortgage,B,Online Portal,Robert Patel,168419,374,50115,4,Approved,4.4,2.8,109.89,Yes,13.43,1884.89
+2023-04-16,Q3-2023,Chicago,Personal Loan,A,Mobile App,Robert Patel,254924,556,232584,4,Approved,3.4,3.8,130.84,Yes,18.05,3834.48
+2023-04-17,Q1-2023,New York,Business Loan,B,Online Portal,Maria Lopez,33959,671,151487,3,Pending,3.1,4.5,95.69,Yes,16.94,479.39
+2023-04-18,Q2-2023,Houston,Credit Card,D,Branch,Maria Lopez,141888,453,55872,23,Declined,3.6,3.0,585.63,No,19.92,2355.34
+2023-04-19,Q3-2024,Phoenix,Credit Card,C,Branch,David Kim,246548,484,128070,14,Declined,4.1,3.1,448.18,No,19.6,4026.95
+2023-04-20,Q1-2023,Chicago,Business Loan,B,Online Portal,David Kim,185584,376,194438,3,Approved,3.9,3.1,90.67,Yes,17.44,2697.15
+2023-04-21,Q2-2023,New York,Mortgage,D,Mobile App,Sarah Chen,477298,389,224415,11,Declined,4.0,2.7,334.21,No,5.26,2092.16
+2023-04-22,Q4-2024,Los Angeles,Mortgage,B,Partner Referral,Maria Lopez,133879,767,46944,8,Approved,3.4,3.6,260.39,No,7.93,884.72
+2023-04-23,Q2-2024,Phoenix,Auto Loan,B,Online Portal,Maria Lopez,339466,332,151440,3,Pending,4.2,4.5,79.33,Yes,21.9,6195.25
+2023-04-24,Q2-2024,Chicago,Mortgage,A,Online Portal,David Kim,296913,481,74281,4,Approved,3.3,3.9,137.18,Yes,9.08,2246.64
+2023-04-25,Q4-2023,Chicago,Credit Card,D,Online Portal,David Kim,65875,830,61042,8,Declined,5.0,3.3,211.58,No,14.96,821.24
+2023-04-26,Q2-2023,Chicago,Personal Loan,C,Branch,Sarah Chen,445653,459,134414,16,Approved,3.2,4.0,504.3,No,7.89,2930.17
+2023-04-27,Q1-2024,Chicago,Mortgage,B,Online Portal,Robert Patel,170258,751,139029,1,Approved,3.6,2.9,32.65,Yes,18.6,2639.0
+2023-04-28,Q1-2023,Chicago,Credit Card,D,Branch,Robert Patel,216770,551,59333,23,Approved,4.5,4.9,590.72,No,15.84,2861.36
+2023-04-29,Q1-2023,Los Angeles,Credit Card,A,Online Portal,Sarah Chen,20014,393,88780,3,Approved,3.7,4.1,90.02,Yes,16.01,267.02
+2023-04-30,Q1-2023,Los Angeles,Credit Card,D,Online Portal,David Kim,437223,779,225207,10,Under Review,3.7,3.0,310.17,No,20.84,7593.11
+2023-05-01,Q2-2023,Phoenix,Auto Loan,B,Branch,James Carter,229067,761,63690,15,Approved,4.0,2.9,460.93,No,22.54,4302.64
+2023-05-02,Q2-2024,Phoenix,Personal Loan,B,Online Portal,Robert Patel,482322,675,200847,1,Approved,4.3,4.9,26.43,Yes,16.44,6607.81
+2023-05-03,Q2-2023,Los Angeles,Auto Loan,B,Branch,Maria Lopez,373193,507,243114,14,Approved,3.0,3.5,396.0,No,12.95,4027.37
+2023-05-04,Q2-2023,New York,Credit Card,B,Branch,David Kim,437368,772,131309,15,Approved,4.3,3.8,459.18,No,16.27,5929.98
+2023-05-05,Q1-2023,Chicago,Mortgage,A,Branch,Robert Patel,79346,420,33393,16,Pending,3.8,4.9,471.14,No,6.13,405.33
+2023-05-06,Q4-2024,Chicago,Personal Loan,C,Mobile App,Robert Patel,50158,789,51107,5,Approved,3.5,4.3,143.74,Yes,13.51,564.7
+2023-05-07,Q2-2024,Phoenix,Auto Loan,A,Partner Referral,James Carter,476434,530,32311,7,Approved,4.8,3.1,188.54,No,6.84,2715.67
+2023-05-08,Q3-2023,Houston,Credit Card,D,Branch,Robert Patel,95486,414,33851,20,Approved,4.7,3.3,544.46,No,20.79,1654.29
+2023-05-09,Q2-2024,New York,Business Loan,C,Branch,James Carter,359826,620,190433,15,Under Review,4.0,3.3,504.25,No,17.62,5283.45
+2023-05-10,Q2-2023,Los Angeles,Personal Loan,E,Online Portal,Robert Patel,295668,661,90132,11,Under Review,3.7,4.1,305.86,No,11.97,2949.29
+2023-05-11,Q3-2024,Chicago,Business Loan,C,Branch,David Kim,174051,426,130472,14,Approved,4.3,3.2,367.51,No,8.3,1203.85
+2023-05-12,Q3-2023,Los Angeles,Auto Loan,A,Branch,Sarah Chen,89027,699,249367,16,Approved,4.3,2.8,401.68,No,23.01,1707.09
+2023-05-13,Q3-2024,New York,Business Loan,D,Partner Referral,James Carter,371278,836,162131,12,Under Review,4.2,4.0,311.33,No,5.88,1819.26
+2023-05-14,Q1-2024,Phoenix,Auto Loan,B,Online Portal,Robert Patel,365796,572,205209,3,Approved,3.8,3.1,77.06,Yes,18.25,5563.15
+2023-05-15,Q3-2024,Phoenix,Credit Card,B,Branch,David Kim,197801,701,245956,14,Approved,3.9,3.9,351.77,No,20.35,3354.38
+2023-05-16,Q3-2023,Houston,Business Loan,C,Online Portal,David Kim,55768,395,198871,2,Declined,3.2,4.2,65.45,Yes,8.09,375.97
+2023-05-17,Q1-2023,Chicago,Auto Loan,E,Mobile App,Sarah Chen,80490,755,135549,11,Declined,3.7,4.0,310.18,No,4.33,290.43
+2023-05-18,Q4-2023,New York,Personal Loan,C,Mobile App,Sarah Chen,400218,465,44061,6,Approved,4.8,3.2,180.26,No,11.49,3832.09
+2023-05-19,Q3-2023,Chicago,Business Loan,D,Online Portal,Maria Lopez,184594,531,26651,10,Declined,3.0,2.9,276.52,No,18.39,2828.9
+2023-05-20,Q1-2024,Chicago,Credit Card,A,Mobile App,Sarah Chen,240097,465,46582,5,Approved,4.7,3.1,151.84,Yes,3.91,782.32
+2023-05-21,Q1-2023,Phoenix,Mortgage,A,Mobile App,James Carter,357574,500,65914,3,Approved,4.5,2.5,102.43,Yes,10.31,3072.16
+2023-05-22,Q2-2024,Chicago,Business Loan,B,Mobile App,Sarah Chen,467201,575,177778,2,Approved,4.1,3.8,59.58,Yes,15.28,5949.03
+2023-05-23,Q1-2023,Chicago,Mortgage,C,Mobile App,Robert Patel,308174,580,122613,6,Declined,3.6,3.1,157.89,No,8.91,2288.19
+2023-05-24,Q4-2023,Chicago,Mortgage,A,Mobile App,James Carter,285715,527,213830,4,Approved,4.2,3.1,117.86,Yes,17.28,4114.3
+2023-05-25,Q3-2023,Houston,Personal Loan,B,Online Portal,Maria Lopez,270986,797,205858,4,Approved,3.8,3.9,136.5,Yes,4.2,948.45
+2023-05-26,Q1-2024,New York,Auto Loan,A,Online Portal,Robert Patel,255031,569,233853,3,Approved,4.6,4.3,78.59,Yes,21.18,4501.3
+2023-05-27,Q1-2023,New York,Auto Loan,B,Online Portal,James Carter,301694,391,120507,2,Approved,5.0,4.4,64.44,Yes,19.3,4852.25
+2023-05-28,Q4-2024,Houston,Mortgage,B,Branch,Maria Lopez,355998,681,98544,14,Approved,4.2,4.1,453.85,No,18.38,5452.7
+2023-05-29,Q4-2023,Los Angeles,Business Loan,C,Mobile App,Sarah Chen,15173,311,52557,3,Declined,4.3,4.0,93.52,Yes,16.44,207.87
+2023-05-30,Q3-2023,Houston,Auto Loan,B,Online Portal,David Kim,226275,715,220873,2,Approved,3.3,4.1,65.58,Yes,10.53,1985.56
+2023-05-31,Q2-2023,Los Angeles,Business Loan,C,Online Portal,Robert Patel,66600,624,220144,4,Under Review,3.1,2.6,110.34,Yes,16.18,897.99
+2023-06-01,Q2-2023,New York,Personal Loan,C,Online Portal,David Kim,251726,665,241534,5,Under Review,3.0,4.0,129.03,Yes,19.52,4094.74
+2023-06-02,Q1-2024,Los Angeles,Auto Loan,E,Online Portal,Maria Lopez,34132,353,220252,11,Declined,4.4,4.7,316.16,No,21.43,609.54
+2023-06-03,Q3-2023,Los Angeles,Business Loan,B,Branch,Sarah Chen,342209,765,107060,17,Approved,3.5,4.2,519.22,No,4.86,1385.95
+2023-06-04,Q3-2024,New York,Personal Loan,D,Branch,James Carter,57282,533,237908,19,Declined,3.3,3.9,488.78,No,11.05,527.47
+2023-06-05,Q4-2023,Houston,Auto Loan,A,Branch,Sarah Chen,408542,699,240449,16,Approved,5.0,4.1,457.36,No,5.15,1753.33
+2023-06-06,Q3-2024,New York,Personal Loan,A,Mobile App,Robert Patel,117651,665,25169,6,Approved,3.9,4.6,179.47,No,16.17,1585.35
+2023-06-07,Q3-2023,New York,Personal Loan,E,Mobile App,Maria Lopez,27637,745,64174,11,Under Review,3.2,4.4,304.32,No,22.06,508.06
+2023-06-08,Q3-2023,Chicago,Business Loan,D,Online Portal,Robert Patel,454556,364,141776,10,Declined,4.3,2.6,328.8,No,8.22,3113.71
+2023-06-09,Q3-2023,Phoenix,Business Loan,A,Online Portal,David Kim,312269,597,128617,4,Approved,4.5,4.9,135.26,Yes,21.9,5698.91
+2023-06-10,Q4-2024,Houston,Auto Loan,B,Online Portal,David Kim,139262,582,209703,3,Approved,4.5,3.0,103.35,Yes,23.79,2760.87
+2023-06-11,Q1-2024,Phoenix,Auto Loan,B,Branch,Sarah Chen,306545,837,29205,14,Approved,4.7,4.3,416.85,No,10.75,2746.13
+2023-06-12,Q3-2024,Houston,Business Loan,D,Online Portal,David Kim,97480,354,77888,5,Under Review,4.6,2.8,163.74,Yes,10.41,845.64
+2023-06-13,Q4-2023,Phoenix,Personal Loan,A,Branch,Maria Lopez,358543,344,202475,15,Approved,4.2,4.1,516.52,No,23.06,6890.0
+2023-06-14,Q1-2023,New York,Credit Card,C,Mobile App,Robert Patel,256749,616,71854,4,Approved,4.4,3.5,108.37,Yes,16.01,3425.46
+2023-06-15,Q2-2023,Chicago,Mortgage,A,Mobile App,Robert Patel,316737,349,222153,5,Approved,4.6,3.9,153.25,Yes,7.58,2000.72
+2023-06-16,Q3-2024,Phoenix,Auto Loan,A,Online Portal,Maria Lopez,52273,475,178296,4,Approved,3.0,3.4,118.64,Yes,13.43,585.02
+2023-06-17,Q4-2024,Phoenix,Personal Loan,B,Online Portal,Maria Lopez,69312,692,62040,3,Approved,4.9,3.9,91.23,Yes,22.07,1274.76
+2023-06-18,Q1-2024,Phoenix,Mortgage,B,Mobile App,Maria Lopez,267300,545,243110,3,Approved,5.0,3.6,98.19,Yes,12.65,2817.79
+2023-06-19,Q4-2023,Chicago,Mortgage,B,Online Portal,Robert Patel,157497,734,173846,5,Approved,3.7,3.0,141.89,Yes,16.35,2145.9
+2023-06-20,Q3-2023,New York,Mortgage,A,Branch,Sarah Chen,295397,706,179816,16,Approved,4.7,4.7,453.19,No,4.95,1218.51
+2023-06-21,Q2-2024,Los Angeles,Auto Loan,C,Online Portal,David Kim,362353,338,229500,3,Under Review,4.7,3.5,80.62,Yes,10.25,3095.1
+2023-06-22,Q3-2023,Houston,Mortgage,C,Branch,Sarah Chen,152705,731,197858,16,Declined,4.3,2.6,434.37,No,12.58,1600.86
+2023-06-23,Q4-2024,Los Angeles,Business Loan,E,Partner Referral,David Kim,94881,827,27633,14,Under Review,4.3,4.7,433.06,No,3.81,301.25
+2023-06-24,Q3-2023,Los Angeles,Business Loan,D,Branch,James Carter,196523,549,217402,23,Declined,4.3,2.8,647.61,No,11.07,1812.92
+2023-06-25,Q3-2024,Los Angeles,Business Loan,A,Mobile App,Maria Lopez,243112,495,76497,3,Approved,3.9,2.9,81.24,Yes,11.68,2366.29
+2023-06-26,Q3-2023,New York,Mortgage,B,Online Portal,James Carter,393845,801,170640,2,Approved,3.7,3.1,68.02,Yes,23.55,7729.21
+2023-06-27,Q2-2024,New York,Auto Loan,B,Online Portal,James Carter,258679,793,53898,1,Approved,4.4,3.8,31.22,Yes,22.27,4800.65
+2023-06-28,Q4-2023,Phoenix,Business Loan,A,Mobile App,Maria Lopez,62950,715,212116,5,Approved,3.4,3.0,144.26,Yes,5.04,264.39
+2023-06-29,Q3-2024,Houston,Credit Card,B,Online Portal,David Kim,184172,378,46063,4,Pending,4.1,4.2,119.23,Yes,12.16,1866.28
+2023-06-30,Q3-2023,Los Angeles,Mortgage,C,Online Portal,Maria Lopez,312500,316,142177,4,Under Review,3.3,3.8,127.18,Yes,8.85,2304.69
+2023-07-01,Q2-2024,Houston,Mortgage,E,Branch,Sarah Chen,53287,623,165653,19,Declined,4.9,3.4,644.59,No,10.96,486.69
+2023-07-02,Q1-2024,Phoenix,Auto Loan,C,Online Portal,Sarah Chen,398082,411,67432,5,Under Review,3.9,2.9,145.85,Yes,8.88,2945.81
+2023-07-03,Q4-2023,Phoenix,Personal Loan,B,Online Portal,Robert Patel,247453,394,34292,2,Approved,4.4,4.6,69.03,Yes,4.45,917.64
+2023-07-04,Q4-2023,Los Angeles,Personal Loan,A,Branch,David Kim,319738,641,238652,16,Approved,4.9,2.8,469.44,No,4.46,1188.36
+2023-07-05,Q1-2024,Chicago,Business Loan,A,Mobile App,James Carter,201190,310,30859,4,Approved,4.0,4.8,108.0,Yes,6.53,1094.81
+2023-07-06,Q2-2024,Los Angeles,Mortgage,B,Online Portal,Sarah Chen,119276,418,139302,2,Approved,4.0,2.7,52.87,Yes,14.81,1472.06
+2023-07-07,Q4-2024,Chicago,Credit Card,B,Branch,Sarah Chen,424337,697,77116,17,Pending,3.5,4.8,548.14,No,17.54,6202.39
+2023-07-08,Q3-2024,Los Angeles,Personal Loan,A,Mobile App,Sarah Chen,151636,404,142836,3,Approved,3.9,4.7,97.46,Yes,7.47,943.93
+2023-07-09,Q4-2024,New York,Business Loan,D,Online Portal,James Carter,5141,342,42705,6,Under Review,3.8,3.9,200.0,No,23.03,98.66
+2023-07-10,Q2-2023,Houston,Auto Loan,A,Branch,Maria Lopez,374153,826,53053,15,Approved,3.1,4.7,513.13,No,9.15,2852.92
+2023-07-11,Q2-2023,New York,Mortgage,B,Branch,Sarah Chen,332128,597,45767,14,Approved,3.7,2.6,466.75,No,18.32,5070.49
+2023-07-12,Q2-2024,Chicago,Mortgage,B,Online Portal,David Kim,401355,736,145700,5,Approved,4.4,4.7,127.01,Yes,20.02,6695.94
+2023-07-13,Q2-2024,Los Angeles,Business Loan,B,Mobile App,Robert Patel,217657,670,200858,5,Approved,4.7,3.6,171.59,Yes,23.08,4186.27
+2023-07-14,Q3-2023,Chicago,Business Loan,E,Online Portal,Sarah Chen,271128,559,29608,5,Under Review,3.8,3.2,151.48,Yes,17.8,4021.73
+2023-07-15,Q2-2023,Los Angeles,Business Loan,A,Online Portal,Sarah Chen,476737,520,118411,1,Approved,3.6,2.6,30.51,Yes,15.86,6300.87
+2023-07-16,Q4-2023,New York,Auto Loan,B,Branch,David Kim,384281,460,182176,16,Approved,3.1,3.1,493.06,No,23.52,7531.91
+2023-07-17,Q2-2023,Houston,Personal Loan,B,Mobile App,David Kim,200473,389,194465,6,Approved,3.9,2.9,174.31,No,7.02,1172.77
+2023-07-18,Q4-2024,Houston,Mortgage,B,Mobile App,Sarah Chen,335435,350,107798,3,Approved,4.3,4.1,86.15,Yes,15.0,4192.94
+2023-07-19,Q4-2023,Phoenix,Credit Card,C,Branch,David Kim,48275,450,136166,14,Approved,4.3,4.0,440.86,No,16.76,674.24
+2023-07-20,Q1-2024,Los Angeles,Mortgage,D,Partner Referral,Maria Lopez,51898,409,154719,14,Declined,3.8,2.6,351.61,No,12.51,541.04
+2023-07-21,Q3-2024,Houston,Mortgage,B,Branch,James Carter,450462,610,226351,14,Approved,3.0,4.2,468.8,No,6.93,2601.42
+2023-07-22,Q4-2023,Los Angeles,Business Loan,D,Online Portal,Robert Patel,404656,323,153078,9,Declined,3.7,3.7,309.44,No,4.71,1588.27
+2023-07-23,Q3-2024,New York,Credit Card,B,Branch,Sarah Chen,201089,600,84302,16,Approved,4.4,3.4,452.73,No,14.56,2439.88
+2023-07-24,Q4-2023,New York,Credit Card,C,Mobile App,James Carter,103310,573,63487,6,Approved,4.6,4.5,202.39,No,8.56,736.94
+2023-07-25,Q3-2024,New York,Business Loan,D,Online Portal,Sarah Chen,19250,418,238026,11,Declined,4.5,4.3,339.97,No,14.93,239.5
+2023-07-26,Q4-2023,Chicago,Business Loan,A,Online Portal,Robert Patel,144861,710,167183,2,Approved,3.8,2.8,60.93,Yes,8.39,1012.82
+2023-07-27,Q1-2023,New York,Personal Loan,B,Partner Referral,James Carter,410297,342,117514,7,Pending,3.9,4.5,227.2,No,4.6,1572.81
+2023-07-28,Q1-2024,Houston,Business Loan,D,Mobile App,Robert Patel,119112,773,138386,8,Declined,3.7,2.7,278.61,No,12.2,1210.97
+2023-07-29,Q1-2023,Los Angeles,Mortgage,E,Branch,David Kim,423905,353,147481,19,Under Review,4.8,4.1,584.81,No,20.95,7400.67
+2023-07-30,Q3-2024,Phoenix,Mortgage,C,Mobile App,Robert Patel,421880,829,103978,5,Approved,3.6,4.0,167.54,Yes,22.76,8001.66
+2023-07-31,Q1-2024,Los Angeles,Business Loan,B,Online Portal,Sarah Chen,65202,821,231573,2,Approved,3.2,4.3,64.9,Yes,7.15,388.5
+2023-08-01,Q1-2024,Los Angeles,Credit Card,B,Partner Referral,David Kim,230728,769,245530,8,Pending,3.7,4.6,252.05,No,19.24,3699.34
+2023-08-02,Q4-2024,Los Angeles,Personal Loan,C,Mobile App,David Kim,84688,742,189158,4,Declined,4.6,2.7,110.14,Yes,20.86,1472.16
+2023-08-03,Q4-2023,Houston,Business Loan,B,Online Portal,Sarah Chen,327468,608,233723,4,Approved,3.9,4.7,135.29,Yes,18.55,5062.11
+2023-08-04,Q4-2023,Houston,Auto Loan,D,Online Portal,Maria Lopez,206742,400,25137,10,Declined,4.6,5.0,290.41,No,15.17,2613.56
+2023-08-05,Q3-2023,Phoenix,Personal Loan,A,Mobile App,Sarah Chen,116751,439,212632,3,Approved,4.7,2.8,97.14,Yes,19.93,1939.04
+2023-08-06,Q2-2024,New York,Mortgage,A,Online Portal,David Kim,408897,780,154658,4,Approved,3.7,2.5,119.87,Yes,23.38,7966.68
+2023-08-07,Q4-2024,Los Angeles,Auto Loan,A,Branch,Maria Lopez,491270,302,88028,16,Approved,3.8,2.8,527.33,No,4.24,1735.82
+2023-08-08,Q1-2024,Los Angeles,Business Loan,A,Mobile App,Robert Patel,134079,333,66846,2,Approved,3.9,4.7,68.46,Yes,6.57,734.08
+2023-08-09,Q3-2024,New York,Business Loan,A,Mobile App,Sarah Chen,215931,473,35116,3,Approved,3.9,2.9,103.09,Yes,22.79,4100.89
+2023-08-10,Q2-2023,Houston,Mortgage,B,Online Portal,James Carter,326143,746,69050,5,Approved,4.4,3.6,125.6,Yes,15.48,4207.24
+2023-08-11,Q2-2024,Chicago,Credit Card,A,Online Portal,Robert Patel,176109,594,229797,3,Approved,4.6,2.9,90.83,Yes,5.28,774.88
+2023-08-12,Q1-2023,Chicago,Auto Loan,B,Online Portal,James Carter,174478,634,173733,1,Approved,4.8,2.8,33.97,Yes,8.79,1278.05
+2023-08-13,Q4-2024,Los Angeles,Mortgage,B,Partner Referral,Robert Patel,40258,466,134577,7,Approved,3.2,2.6,202.85,No,17.07,572.67
+2023-08-14,Q1-2024,Houston,Credit Card,B,Branch,Sarah Chen,209785,375,210465,14,Approved,3.6,4.0,379.7,No,11.78,2059.39
+2023-08-15,Q1-2024,New York,Auto Loan,B,Online Portal,Sarah Chen,30042,644,238312,2,Approved,4.1,2.5,53.9,Yes,5.83,145.95
+2023-08-16,Q2-2024,Los Angeles,Credit Card,A,Online Portal,Sarah Chen,208535,785,172480,2,Approved,4.7,3.8,51.34,Yes,5.4,938.41
+2023-08-17,Q2-2023,Phoenix,Credit Card,C,Branch,Robert Patel,266987,625,229037,17,Under Review,4.3,3.8,437.06,No,10.42,2318.34
+2023-08-18,Q1-2023,Houston,Business Loan,C,Branch,Robert Patel,485298,838,220724,15,Approved,4.8,3.1,462.06,No,8.43,3409.22
+2023-08-19,Q2-2023,Los Angeles,Business Loan,B,Online Portal,Robert Patel,328616,762,233304,3,Approved,4.0,3.7,84.38,Yes,9.85,2697.39
+2023-08-20,Q1-2024,Phoenix,Personal Loan,A,Mobile App,David Kim,44286,782,93659,4,Approved,4.2,2.9,114.71,Yes,10.73,395.99
+2023-08-21,Q1-2023,New York,Auto Loan,A,Online Portal,Sarah Chen,343003,497,142025,5,Approved,4.0,3.3,154.97,Yes,18.9,5402.3
+2023-08-22,Q4-2023,Los Angeles,Mortgage,B,Branch,Maria Lopez,31736,572,94072,17,Approved,3.9,3.5,435.59,No,16.75,442.98
+2023-08-23,Q3-2024,Chicago,Personal Loan,A,Branch,Sarah Chen,32857,411,61416,13,Approved,4.2,4.0,369.13,No,3.57,97.75
+2023-08-24,Q3-2024,Los Angeles,Business Loan,A,Online Portal,Sarah Chen,481498,793,87880,2,Approved,3.7,3.6,54.1,Yes,20.66,8289.79
+2023-08-25,Q3-2023,Houston,Mortgage,C,Online Portal,David Kim,341372,464,133372,2,Declined,4.2,2.5,62.39,Yes,10.73,3052.43
+2023-08-26,Q3-2024,Chicago,Personal Loan,B,Online Portal,James Carter,277237,601,43937,3,Approved,4.4,2.8,77.94,Yes,8.39,1938.35
+2023-08-27,Q2-2023,Chicago,Personal Loan,C,Online Portal,James Carter,44017,574,74173,5,Declined,4.9,3.6,170.91,Yes,18.42,675.66
+2023-08-28,Q1-2023,New York,Mortgage,B,Online Portal,David Kim,399625,725,168988,3,Pending,4.8,3.2,78.75,Yes,4.44,1478.61
+2023-08-29,Q3-2023,Los Angeles,Auto Loan,D,Online Portal,Sarah Chen,212046,505,97624,9,Under Review,4.1,3.7,264.31,No,15.32,2707.12
+2023-08-30,Q1-2023,New York,Business Loan,D,Branch,James Carter,116591,340,196726,19,Under Review,3.1,2.7,538.36,No,13.25,1287.36
+2023-08-31,Q4-2024,Los Angeles,Mortgage,B,Online Portal,Robert Patel,351664,698,111187,4,Approved,4.5,4.5,129.32,Yes,4.37,1280.64
+2023-09-01,Q3-2024,Houston,Auto Loan,B,Mobile App,Robert Patel,491038,580,158042,3,Approved,3.0,3.6,88.67,Yes,13.65,5585.56
+2023-09-02,Q2-2023,Houston,Auto Loan,C,Mobile App,James Carter,45768,415,38116,3,Under Review,4.3,4.2,84.51,Yes,15.22,580.49
+2023-09-03,Q3-2023,Chicago,Personal Loan,B,Branch,James Carter,477463,454,25483,15,Approved,4.5,3.5,494.4,No,20.73,8248.17
+2023-09-04,Q1-2024,New York,Auto Loan,E,Branch,Robert Patel,112136,511,64331,19,Declined,4.3,4.3,626.51,No,8.89,830.74
+2023-09-05,Q3-2024,Phoenix,Personal Loan,E,Online Portal,Sarah Chen,407890,468,73612,7,Declined,3.0,4.7,213.76,No,20.99,7134.68
+2023-09-06,Q4-2024,Chicago,Auto Loan,B,Branch,Robert Patel,44860,608,66462,14,Pending,4.9,3.0,489.43,No,16.96,634.02
+2023-09-07,Q3-2024,Chicago,Auto Loan,A,Online Portal,Sarah Chen,6326,611,223731,2,Pending,5.0,3.7,62.22,Yes,11.75,61.94
+2023-09-08,Q1-2024,Phoenix,Business Loan,A,Online Portal,Robert Patel,165338,569,147525,2,Approved,4.3,3.0,58.54,Yes,4.21,580.06
+2023-09-09,Q4-2023,Phoenix,Personal Loan,E,Partner Referral,Robert Patel,82784,525,149106,14,Declined,3.6,4.7,480.19,No,9.86,680.21
+2023-09-10,Q3-2023,Chicago,Credit Card,D,Partner Referral,David Kim,194575,838,57023,16,Declined,4.8,2.8,410.01,No,15.22,2467.86
+2023-09-11,Q1-2023,Phoenix,Credit Card,C,Online Portal,Robert Patel,412754,611,227847,2,Approved,4.6,2.6,65.6,Yes,13.2,4540.29
+2023-09-12,Q3-2024,Houston,Personal Loan,E,Mobile App,Robert Patel,35960,519,41140,10,Declined,3.2,4.6,251.59,No,21.47,643.38
+2023-09-13,Q1-2023,Houston,Business Loan,A,Online Portal,David Kim,384739,390,126426,3,Approved,4.0,3.8,87.32,Yes,10.67,3420.97
+2023-09-14,Q4-2023,New York,Auto Loan,C,Online Portal,Maria Lopez,479594,792,49795,2,Approved,3.8,4.8,58.34,Yes,12.73,5087.69
+2023-09-15,Q4-2024,New York,Mortgage,A,Online Portal,Robert Patel,355974,410,208096,5,Approved,4.8,4.3,149.96,Yes,8.13,2411.72
+2023-09-16,Q1-2023,Los Angeles,Personal Loan,C,Mobile App,Robert Patel,153925,330,65251,3,Approved,3.4,3.2,100.45,Yes,4.44,569.52
+2023-09-17,Q2-2023,Chicago,Mortgage,E,Online Portal,Maria Lopez,264696,339,234633,5,Declined,3.1,4.3,154.59,Yes,14.83,3271.2
+2023-09-18,Q4-2023,Houston,Credit Card,A,Online Portal,Robert Patel,50350,592,130485,2,Approved,4.3,2.9,57.59,Yes,3.96,166.15
+2023-09-19,Q2-2024,New York,Credit Card,A,Mobile App,Sarah Chen,119278,847,52574,3,Approved,4.2,4.4,76.91,Yes,21.56,2143.03
+2023-09-20,Q3-2024,Los Angeles,Personal Loan,B,Branch,David Kim,148063,314,172652,16,Pending,3.6,2.6,528.45,No,23.68,2921.78
+2023-09-21,Q4-2024,New York,Business Loan,D,Branch,Robert Patel,116191,440,220266,23,Under Review,3.3,4.7,590.51,No,22.53,2181.49
+2023-09-22,Q4-2023,New York,Auto Loan,D,Online Portal,Maria Lopez,269190,806,200503,7,Under Review,4.5,4.9,199.3,No,4.03,904.03
+2023-09-23,Q3-2024,New York,Auto Loan,C,Online Portal,David Kim,462314,586,128375,5,Approved,3.1,4.4,155.27,Yes,4.59,1768.35
+2023-09-24,Q2-2024,New York,Mortgage,B,Online Portal,David Kim,218158,605,190077,3,Approved,3.5,3.4,96.73,Yes,19.28,3505.07
+2023-09-25,Q3-2024,Chicago,Credit Card,C,Branch,James Carter,135505,521,57559,17,Approved,3.8,4.8,449.67,No,4.42,499.11
+2023-09-26,Q3-2023,Houston,Personal Loan,B,Online Portal,Maria Lopez,370725,325,138381,1,Approved,4.3,3.3,30.4,Yes,21.68,6697.76
+2023-09-27,Q4-2023,Los Angeles,Personal Loan,A,Mobile App,David Kim,102300,642,120599,6,Approved,3.2,2.5,155.18,No,17.82,1519.16
+2023-09-28,Q1-2023,Los Angeles,Mortgage,B,Mobile App,Maria Lopez,312112,789,83958,5,Approved,3.3,4.1,130.31,Yes,4.59,1193.83
+2023-09-29,Q1-2023,Chicago,Business Loan,C,Online Portal,David Kim,369411,454,199308,4,Approved,3.3,3.1,129.16,Yes,16.6,5110.19
+2023-09-30,Q4-2024,Houston,Business Loan,C,Online Portal,David Kim,348471,402,158871,5,Approved,4.3,2.7,150.1,Yes,23.96,6957.8
+2023-10-01,Q1-2023,Houston,Personal Loan,B,Partner Referral,James Carter,190939,520,172984,9,Approved,4.3,3.8,237.42,No,21.73,3457.59
+2023-10-02,Q4-2024,Phoenix,Business Loan,A,Online Portal,James Carter,127480,575,240455,4,Approved,3.1,2.9,124.97,Yes,14.94,1587.13
+2023-10-03,Q2-2023,Los Angeles,Credit Card,A,Online Portal,Robert Patel,274820,562,94993,3,Approved,4.6,3.3,80.17,Yes,11.18,2560.41
+2023-10-04,Q3-2023,Chicago,Business Loan,B,Branch,Sarah Chen,166382,746,42428,16,Approved,3.3,3.9,519.59,No,20.47,2838.2
+2023-10-05,Q1-2024,Los Angeles,Mortgage,C,Branch,David Kim,416418,490,205196,17,Under Review,4.5,4.3,546.73,No,14.1,4892.91
+2023-10-06,Q2-2024,Chicago,Business Loan,D,Online Portal,Maria Lopez,448576,522,210541,8,Declined,4.5,3.4,217.65,No,15.96,5966.06
+2023-10-07,Q2-2023,New York,Business Loan,C,Partner Referral,Robert Patel,269121,799,117039,6,Approved,4.0,4.9,173.24,No,18.44,4135.49
+2023-10-08,Q3-2024,New York,Mortgage,C,Mobile App,Sarah Chen,453565,849,208894,4,Under Review,4.0,3.1,135.86,Yes,5.4,2041.04
+2023-10-09,Q1-2023,Phoenix,Credit Card,C,Online Portal,Maria Lopez,469175,842,46933,3,Approved,4.0,2.9,97.92,Yes,23.21,9074.63
+2023-10-10,Q3-2024,Phoenix,Mortgage,A,Online Portal,Robert Patel,56145,472,165783,3,Approved,4.6,2.6,96.19,Yes,23.78,1112.61
+2023-10-11,Q4-2023,Chicago,Auto Loan,A,Online Portal,Robert Patel,170478,389,207659,4,Approved,4.9,4.4,107.68,Yes,12.38,1758.76
+2023-10-12,Q1-2023,Chicago,Business Loan,A,Online Portal,Robert Patel,235837,475,163526,4,Approved,4.5,3.2,129.91,Yes,5.18,1018.03
+2023-10-13,Q2-2023,Chicago,Personal Loan,A,Branch,Maria Lopez,163780,497,192836,14,Approved,4.9,3.5,353.68,No,8.15,1112.34
+2023-10-14,Q1-2024,Phoenix,Credit Card,C,Online Portal,Robert Patel,311898,564,121271,4,Approved,5.0,4.4,135.92,Yes,7.12,1850.59
+2023-10-15,Q3-2023,Houston,Business Loan,A,Online Portal,Robert Patel,20448,800,89678,5,Approved,4.4,4.9,174.52,Yes,17.54,298.88
+2023-10-16,Q2-2023,Houston,Credit Card,B,Online Portal,David Kim,181810,484,70564,2,Approved,3.3,4.0,64.9,Yes,6.54,990.86
+2023-10-17,Q3-2024,Phoenix,Auto Loan,A,Online Portal,Maria Lopez,243299,829,26545,5,Approved,3.6,2.6,164.4,Yes,15.8,3203.44
+2023-10-18,Q3-2023,Houston,Business Loan,B,Branch,James Carter,213609,346,100965,17,Approved,3.6,2.8,542.87,No,8.93,1589.61
+2023-10-19,Q4-2024,Los Angeles,Mortgage,A,Online Portal,David Kim,459990,360,93353,4,Approved,4.7,2.8,102.31,Yes,8.57,3285.1
+2023-10-20,Q4-2024,New York,Credit Card,A,Mobile App,Maria Lopez,58713,752,119473,3,Approved,3.7,3.3,91.86,Yes,8.42,411.97
+2023-10-21,Q3-2023,New York,Mortgage,E,Online Portal,Sarah Chen,493838,418,75066,12,Approved,4.1,3.2,373.39,No,22.79,9378.81
+2023-10-22,Q2-2024,Phoenix,Business Loan,A,Branch,Sarah Chen,224701,497,196028,16,Approved,3.7,4.3,447.89,No,15.97,2990.4
+2023-10-23,Q3-2024,Los Angeles,Auto Loan,B,Mobile App,James Carter,281692,548,154627,4,Approved,4.8,2.9,104.77,Yes,16.31,3828.66
+2023-10-24,Q1-2023,Chicago,Personal Loan,A,Online Portal,Robert Patel,347412,428,241512,3,Approved,3.6,3.3,95.04,Yes,19.82,5738.09
+2023-10-25,Q2-2024,Phoenix,Mortgage,A,Online Portal,James Carter,65625,590,179307,2,Approved,3.7,4.2,57.76,Yes,15.23,832.89
+2023-10-26,Q4-2024,Los Angeles,Auto Loan,A,Mobile App,Sarah Chen,327031,315,185276,5,Approved,3.9,4.4,140.38,Yes,13.89,3785.38
+2023-10-27,Q4-2024,Houston,Business Loan,A,Partner Referral,Maria Lopez,466035,393,92387,9,Approved,3.3,4.8,229.54,No,8.81,3421.47
+2023-10-28,Q4-2023,Chicago,Personal Loan,C,Online Portal,David Kim,257431,833,212546,3,Approved,3.8,4.1,83.62,Yes,8.67,1859.94
+2023-10-29,Q2-2023,Los Angeles,Auto Loan,A,Online Portal,David Kim,103217,743,237819,4,Approved,3.2,2.7,101.57,Yes,12.41,1067.44
+2023-10-30,Q4-2023,Los Angeles,Mortgage,E,Mobile App,Robert Patel,113704,564,229230,7,Under Review,4.9,2.9,219.43,No,13.91,1318.02
+2023-10-31,Q1-2024,Houston,Mortgage,C,Online Portal,James Carter,196688,811,131478,3,Approved,3.2,3.3,89.82,Yes,9.1,1491.55
+2023-11-01,Q1-2023,Chicago,Auto Loan,A,Online Portal,Maria Lopez,136246,591,180099,2,Approved,4.9,2.7,51.92,Yes,11.91,1352.24
+2023-11-02,Q4-2024,Los Angeles,Business Loan,B,Online Portal,James Carter,466955,401,206654,3,Approved,4.6,4.6,88.31,Yes,22.77,8860.47
+2023-11-03,Q4-2023,Houston,Auto Loan,A,Online Portal,David Kim,421950,376,98347,2,Approved,4.4,4.4,68.76,Yes,4.21,1480.34
+2023-11-04,Q1-2024,Houston,Mortgage,C,Online Portal,David Kim,417076,532,235585,2,Approved,3.6,4.1,60.49,Yes,8.02,2787.46
+2023-11-05,Q3-2024,New York,Mortgage,C,Branch,Sarah Chen,118446,373,231958,15,Approved,4.7,4.9,508.57,No,5.24,517.21
+2023-11-06,Q4-2023,Phoenix,Mortgage,B,Mobile App,Sarah Chen,247454,302,87789,3,Approved,4.6,3.5,91.0,Yes,15.06,3105.55
+2023-11-07,Q1-2024,Chicago,Credit Card,E,Online Portal,Sarah Chen,293457,305,87252,8,Under Review,3.3,3.7,207.37,No,10.23,2501.72
+2023-11-08,Q2-2023,Houston,Credit Card,D,Online Portal,Robert Patel,273139,738,50727,10,Declined,4.1,2.6,339.44,No,18.96,4315.6
+2023-11-09,Q2-2023,Chicago,Mortgage,D,Online Portal,Maria Lopez,194916,835,91750,10,Declined,3.5,3.1,265.93,No,8.1,1315.68
+2023-11-10,Q2-2024,New York,Personal Loan,E,Online Portal,Sarah Chen,197698,460,235195,5,Approved,4.3,3.6,136.16,Yes,6.46,1064.27
+2023-11-11,Q3-2024,Houston,Auto Loan,A,Online Portal,Maria Lopez,436229,442,218048,2,Approved,4.1,4.5,51.61,Yes,11.04,4013.31
+2023-11-12,Q2-2024,Houston,Auto Loan,A,Mobile App,David Kim,312886,746,164850,3,Approved,3.2,3.9,78.45,Yes,8.11,2114.59
+2023-11-13,Q2-2023,Houston,Business Loan,C,Mobile App,Maria Lopez,209803,780,165373,4,Declined,3.8,4.2,100.44,Yes,18.93,3309.64
+2023-11-14,Q1-2024,Chicago,Mortgage,B,Mobile App,Sarah Chen,437841,771,171286,3,Approved,3.3,4.9,84.41,Yes,23.26,8486.82
+2023-11-15,Q3-2024,Houston,Mortgage,E,Mobile App,Robert Patel,10786,428,181981,8,Approved,4.3,4.1,203.31,No,9.4,84.49
+2023-11-16,Q4-2024,Phoenix,Personal Loan,C,Mobile App,Sarah Chen,304661,358,143777,6,Approved,4.3,3.1,178.91,No,16.71,4242.4
+2023-11-17,Q4-2023,New York,Mortgage,A,Online Portal,Sarah Chen,215193,456,46975,2,Approved,4.2,2.6,64.59,Yes,4.95,887.67
+2023-11-18,Q2-2023,Phoenix,Personal Loan,B,Online Portal,David Kim,350329,788,211733,4,Approved,3.7,4.2,129.89,Yes,6.0,1751.64
+2023-11-19,Q2-2023,Chicago,Business Loan,C,Branch,Robert Patel,243037,615,191542,16,Approved,3.8,4.2,400.66,No,9.86,1996.95
+2023-11-20,Q1-2024,New York,Auto Loan,E,Online Portal,Maria Lopez,307985,331,38836,9,Declined,4.5,4.0,235.04,No,13.31,3416.07
+2023-11-21,Q3-2023,New York,Personal Loan,A,Online Portal,Sarah Chen,245477,347,133750,4,Approved,4.9,4.4,122.91,Yes,15.66,3203.47
+2023-11-22,Q2-2024,Chicago,Credit Card,D,Branch,Maria Lopez,29582,460,48917,22,Declined,4.6,2.7,655.89,No,13.12,323.43
+2023-11-23,Q1-2023,Chicago,Business Loan,A,Mobile App,Robert Patel,86459,665,98220,2,Approved,4.1,3.5,52.43,Yes,23.47,1690.99
+2023-11-24,Q2-2023,New York,Business Loan,B,Online Portal,James Carter,375328,477,116564,2,Approved,4.3,4.4,59.3,Yes,10.14,3171.52
+2023-11-25,Q3-2024,New York,Auto Loan,C,Branch,James Carter,388490,402,136949,15,Approved,3.6,2.7,418.32,No,22.6,7316.56
+2023-11-26,Q3-2023,New York,Auto Loan,A,Online Portal,David Kim,214931,644,191213,3,Approved,4.0,4.2,88.48,Yes,10.45,1871.69
+2023-11-27,Q2-2024,New York,Business Loan,A,Partner Referral,Sarah Chen,475770,633,165483,7,Approved,3.8,3.1,204.73,No,8.5,3370.04
+2023-11-28,Q2-2024,Los Angeles,Credit Card,C,Mobile App,James Carter,425854,822,238688,5,Approved,4.8,2.9,128.22,Yes,22.98,8155.1
+2023-11-29,Q1-2023,New York,Auto Loan,C,Online Portal,James Carter,499862,593,53733,3,Approved,4.8,2.9,92.63,Yes,23.73,9884.77
+2023-11-30,Q2-2024,New York,Auto Loan,B,Branch,Robert Patel,239390,365,56632,16,Approved,3.6,4.7,474.48,No,22.95,4578.33
+2023-12-01,Q2-2024,Phoenix,Personal Loan,B,Online Portal,Sarah Chen,340188,590,62213,3,Approved,4.8,3.7,94.07,Yes,8.55,2423.84
+2023-12-02,Q3-2023,Houston,Mortgage,B,Branch,Maria Lopez,287074,431,121519,17,Approved,3.8,3.5,541.47,No,13.96,3339.63
+2023-12-03,Q4-2024,Houston,Auto Loan,B,Branch,Maria Lopez,26191,788,87393,15,Approved,3.2,3.0,489.43,No,23.51,513.13
+2023-12-04,Q4-2024,Chicago,Auto Loan,D,Online Portal,David Kim,380066,606,133992,9,Approved,4.6,3.7,305.23,No,4.06,1285.89
+2023-12-05,Q1-2023,Houston,Personal Loan,B,Online Portal,Maria Lopez,27643,520,185647,3,Approved,3.5,3.6,101.44,Yes,11.92,274.59
+2023-12-06,Q2-2023,New York,Credit Card,D,Online Portal,Maria Lopez,123716,714,96246,9,Under Review,4.9,4.2,282.71,No,20.59,2122.76
+2023-12-07,Q2-2024,Houston,Mortgage,E,Branch,Maria Lopez,86395,653,220356,22,Approved,4.3,3.8,708.54,No,14.61,1051.86
+2023-12-08,Q4-2023,Los Angeles,Credit Card,C,Branch,Sarah Chen,168583,361,121595,14,Declined,4.6,3.2,408.13,No,11.83,1661.95
+2023-12-09,Q2-2024,Houston,Business Loan,E,Online Portal,David Kim,102009,668,32484,7,Under Review,4.8,4.4,221.33,No,22.15,1882.92
+2023-12-10,Q3-2023,Los Angeles,Mortgage,C,Online Portal,David Kim,111653,515,245367,3,Declined,3.5,5.0,79.02,Yes,15.28,1421.71
+2023-12-11,Q3-2024,New York,Personal Loan,A,Online Portal,Maria Lopez,397172,792,188991,3,Approved,4.5,4.3,100.88,Yes,14.46,4785.92
+2023-12-12,Q4-2023,Chicago,Business Loan,A,Mobile App,James Carter,177917,845,39396,4,Approved,4.8,3.9,104.71,Yes,11.19,1659.08
+2023-12-13,Q2-2023,Los Angeles,Mortgage,A,Mobile App,Robert Patel,390722,644,50362,2,Approved,4.2,4.2,54.1,Yes,16.03,5219.39
+2023-12-14,Q4-2024,Phoenix,Personal Loan,A,Branch,James Carter,415769,603,26796,15,Approved,3.0,3.1,423.12,No,15.97,5533.19
+2023-12-15,Q1-2023,Los Angeles,Auto Loan,A,Online Portal,David Kim,289008,590,71796,1,Approved,3.0,2.8,26.64,Yes,6.31,1519.7
+2023-12-16,Q4-2023,New York,Personal Loan,B,Mobile App,James Carter,80892,524,33455,3,Approved,3.8,4.9,83.74,Yes,17.58,1185.07
+2023-12-17,Q1-2024,Chicago,Credit Card,E,Mobile App,Maria Lopez,354924,339,123832,8,Under Review,3.2,2.8,213.25,No,13.26,3921.91
+2023-12-18,Q4-2023,Houston,Mortgage,D,Online Portal,Sarah Chen,152757,671,33760,8,Declined,3.1,4.0,262.38,No,12.3,1565.76
+2023-12-19,Q1-2023,New York,Credit Card,D,Online Portal,Sarah Chen,151611,849,189030,10,Declined,4.7,2.9,313.68,No,6.87,867.97
+2023-12-20,Q4-2024,New York,Business Loan,C,Partner Referral,David Kim,444608,763,94904,7,Approved,4.4,3.3,241.27,No,16.36,6061.49
+2023-12-21,Q4-2023,Chicago,Business Loan,B,Branch,Sarah Chen,484876,542,249638,16,Approved,4.9,4.9,448.63,No,21.23,8578.26
+2023-12-22,Q4-2023,Chicago,Credit Card,D,Mobile App,David Kim,126332,338,154972,9,Declined,4.7,4.1,231.82,No,19.58,2061.32
+2023-12-23,Q2-2024,Chicago,Credit Card,A,Online Portal,David Kim,79372,313,111868,1,Approved,4.4,3.0,25.49,Yes,10.64,703.77
+2023-12-24,Q1-2023,Houston,Personal Loan,A,Online Portal,David Kim,35149,848,245435,3,Approved,4.4,4.8,88.76,Yes,9.85,288.51
+2023-12-25,Q4-2023,Houston,Mortgage,B,Partner Referral,James Carter,416760,764,29682,7,Approved,3.3,3.9,178.19,No,11.2,3889.76
+2023-12-26,Q3-2024,New York,Business Loan,B,Mobile App,David Kim,170154,844,152637,3,Pending,3.0,3.5,84.21,Yes,21.1,2991.87
+2023-12-27,Q3-2023,New York,Auto Loan,A,Online Portal,Robert Patel,382461,576,78763,4,Approved,4.5,4.7,118.97,Yes,20.45,6517.77
+2023-12-28,Q1-2024,Phoenix,Credit Card,C,Online Portal,Maria Lopez,145820,665,199525,4,Approved,4.2,3.4,103.89,Yes,17.67,2147.2
+2023-12-29,Q4-2024,New York,Mortgage,A,Mobile App,David Kim,112277,339,166752,5,Approved,4.7,2.6,143.32,Yes,13.14,1229.43
+2023-12-30,Q2-2023,New York,Mortgage,B,Online Portal,David Kim,292749,711,175023,3,Approved,3.6,4.0,88.43,Yes,5.65,1378.36
+2023-12-31,Q3-2024,Houston,Business Loan,C,Online Portal,David Kim,387598,845,82490,3,Approved,4.7,4.7,76.39,Yes,12.0,3875.98
+2024-01-01,Q4-2024,Los Angeles,Auto Loan,B,Branch,Maria Lopez,126080,758,83505,14,Approved,3.9,4.3,352.66,No,15.68,1647.45
+2024-01-02,Q2-2024,Houston,Personal Loan,C,Branch,James Carter,421791,631,33589,16,Under Review,4.4,4.1,451.54,No,9.38,3297.0
+2024-01-03,Q3-2024,Chicago,Business Loan,B,Online Portal,David Kim,480448,302,127379,2,Pending,4.3,4.3,64.97,Yes,14.21,5689.31
+2024-01-04,Q4-2023,Phoenix,Personal Loan,B,Online Portal,David Kim,487677,503,97170,3,Approved,3.9,4.4,104.36,Yes,17.97,7302.96
+2024-01-05,Q3-2024,Phoenix,Mortgage,B,Branch,Sarah Chen,21568,434,225749,15,Approved,4.9,2.5,417.63,No,22.68,407.64
+2024-01-06,Q2-2023,Los Angeles,Business Loan,D,Online Portal,James Carter,24408,387,114264,6,Declined,3.0,3.8,199.59,No,5.59,113.7
+2024-01-07,Q1-2024,Los Angeles,Auto Loan,B,Online Portal,Robert Patel,468839,690,74525,4,Approved,3.8,4.1,135.0,Yes,19.92,7782.73
+2024-01-08,Q3-2023,Phoenix,Personal Loan,A,Online Portal,Maria Lopez,84577,536,25173,3,Approved,3.9,4.1,97.38,Yes,22.01,1551.28
+2024-01-09,Q1-2023,Chicago,Mortgage,A,Mobile App,David Kim,373293,585,197573,4,Approved,3.5,4.8,117.5,Yes,16.54,5145.22
+2024-01-10,Q4-2024,Los Angeles,Credit Card,A,Branch,Sarah Chen,398531,329,148854,13,Approved,4.8,4.7,352.03,No,8.7,2889.35
+2024-01-11,Q1-2024,Chicago,Auto Loan,B,Mobile App,Maria Lopez,376058,327,43785,2,Approved,4.4,4.2,53.88,Yes,21.15,6628.02
+2024-01-12,Q3-2024,New York,Mortgage,B,Mobile App,Robert Patel,83042,378,143860,2,Approved,4.5,4.9,50.99,Yes,10.53,728.69
+2024-01-13,Q4-2024,Houston,Mortgage,C,Online Portal,Maria Lopez,303001,423,48737,4,Approved,3.4,4.7,130.46,Yes,17.07,4310.19
+2024-01-14,Q2-2023,Houston,Credit Card,A,Branch,David Kim,37194,717,135021,16,Approved,4.5,2.8,421.75,No,14.62,453.15
+2024-01-15,Q2-2023,Houston,Auto Loan,A,Online Portal,Maria Lopez,405874,560,84673,3,Approved,4.7,5.0,98.32,Yes,8.29,2803.91
+2024-01-16,Q1-2023,Phoenix,Mortgage,A,Online Portal,James Carter,188441,455,178839,2,Approved,5.0,3.9,60.41,Yes,19.09,2997.78
+2024-01-17,Q2-2023,Los Angeles,Personal Loan,B,Branch,Maria Lopez,206456,708,164439,16,Approved,4.4,3.5,456.43,No,4.83,830.99
+2024-01-18,Q2-2023,Chicago,Business Loan,B,Online Portal,James Carter,428998,847,63855,4,Approved,3.8,3.9,108.75,Yes,3.75,1340.62
+2024-01-19,Q1-2023,Los Angeles,Mortgage,A,Partner Referral,Robert Patel,48275,570,26395,8,Approved,4.3,3.0,254.35,No,9.49,381.77
+2024-01-20,Q4-2024,Los Angeles,Business Loan,A,Online Portal,James Carter,5061,791,59196,1,Approved,3.2,4.7,25.84,Yes,9.29,39.18
+2024-01-21,Q2-2024,Los Angeles,Auto Loan,A,Mobile App,Sarah Chen,93132,552,101792,3,Approved,4.6,4.2,84.32,Yes,15.09,1171.13
+2024-01-22,Q3-2024,Chicago,Business Loan,C,Branch,Maria Lopez,240087,607,144206,14,Declined,3.4,3.4,478.83,No,17.8,3561.29
+2024-01-23,Q2-2024,Phoenix,Business Loan,D,Mobile App,James Carter,26480,613,47140,7,Declined,4.7,4.3,224.43,No,15.52,342.47
+2024-01-24,Q3-2024,Los Angeles,Mortgage,E,Partner Referral,James Carter,427082,719,93766,14,Under Review,4.0,3.8,381.84,No,6.43,2288.45
+2024-01-25,Q2-2023,Los Angeles,Personal Loan,A,Mobile App,James Carter,283535,783,208874,3,Approved,3.5,4.3,87.89,Yes,4.06,959.29
+2024-01-26,Q1-2024,Houston,Credit Card,A,Mobile App,James Carter,360631,362,66898,6,Approved,3.9,4.7,189.82,No,6.22,1869.27
+2024-01-27,Q3-2024,Chicago,Mortgage,B,Online Portal,Maria Lopez,188774,309,103873,2,Approved,4.3,3.5,50.2,Yes,11.65,1832.68
+2024-01-28,Q2-2023,Chicago,Personal Loan,E,Online Portal,James Carter,58741,771,76678,9,Approved,4.0,3.5,313.87,No,13.87,678.95
+2024-01-29,Q2-2023,New York,Business Loan,E,Online Portal,James Carter,465691,456,209757,7,Declined,3.9,4.6,186.21,No,23.09,8960.67
+2024-01-30,Q3-2024,Houston,Personal Loan,A,Online Portal,David Kim,474242,321,31029,5,Approved,3.1,4.0,127.83,Yes,23.91,9449.27
+2024-01-31,Q1-2023,Chicago,Auto Loan,C,Online Portal,Robert Patel,493632,405,235558,3,Declined,4.4,4.9,89.79,Yes,9.97,4101.26
+2024-02-01,Q4-2024,Phoenix,Mortgage,B,Online Portal,James Carter,27621,420,62758,3,Approved,4.9,3.7,92.44,Yes,10.74,247.21
+2024-02-02,Q4-2023,Phoenix,Personal Loan,B,Online Portal,Maria Lopez,93615,640,73375,5,Approved,4.9,3.4,155.74,Yes,4.97,387.72
+2024-02-03,Q4-2023,New York,Auto Loan,C,Online Portal,Sarah Chen,283011,840,37300,4,Declined,4.9,4.9,100.38,Yes,4.57,1077.8
+2024-02-04,Q2-2024,Chicago,Business Loan,B,Online Portal,Sarah Chen,329205,412,95519,2,Approved,4.0,3.7,50.45,Yes,13.79,3783.11
+2024-02-05,Q1-2023,New York,Auto Loan,E,Branch,David Kim,22695,692,230006,19,Under Review,3.9,3.9,578.91,No,11.37,215.04
+2024-02-06,Q2-2024,Phoenix,Business Loan,A,Online Portal,David Kim,229015,774,220653,4,Approved,3.5,3.8,102.48,Yes,5.96,1137.44
+2024-02-07,Q4-2024,Phoenix,Business Loan,C,Online Portal,James Carter,18953,592,130537,2,Approved,4.2,3.9,63.19,Yes,6.24,98.56
+2024-02-08,Q2-2023,Phoenix,Personal Loan,B,Mobile App,Maria Lopez,161312,628,209395,2,Approved,3.8,4.2,60.95,Yes,17.18,2309.45
+2024-02-09,Q3-2024,New York,Business Loan,E,Mobile App,Robert Patel,456980,394,141007,12,Declined,3.7,4.6,400.85,No,20.15,7673.46
+2024-02-10,Q2-2024,New York,Business Loan,E,Partner Referral,Maria Lopez,343770,781,165651,9,Declined,4.9,3.3,240.25,No,11.71,3354.62
+2024-02-11,Q1-2023,Chicago,Business Loan,A,Branch,Sarah Chen,489486,621,173635,17,Approved,3.3,3.1,550.16,No,14.72,6004.36
+2024-02-12,Q3-2024,Phoenix,Personal Loan,C,Mobile App,James Carter,222513,652,25262,4,Approved,3.2,2.5,125.93,Yes,21.22,3934.77
+2024-02-13,Q4-2024,Chicago,Credit Card,B,Partner Referral,Robert Patel,103323,800,96702,8,Pending,4.1,4.5,260.06,No,21.47,1848.62
+2024-02-14,Q3-2023,Los Angeles,Mortgage,B,Partner Referral,Maria Lopez,277112,399,45797,8,Pending,4.8,3.3,229.28,No,17.99,4154.37
+2024-02-15,Q1-2023,New York,Mortgage,C,Mobile App,David Kim,271787,780,116564,3,Approved,4.4,2.7,104.71,Yes,11.13,2520.82
+2024-02-16,Q3-2024,Houston,Business Loan,A,Branch,James Carter,213751,656,233644,15,Approved,4.2,3.6,388.49,No,3.95,703.6
+2024-02-17,Q2-2023,Houston,Auto Loan,A,Branch,Sarah Chen,348056,387,150679,13,Pending,3.5,4.8,424.65,No,11.67,3384.84
+2024-02-18,Q3-2024,Houston,Business Loan,A,Branch,David Kim,413169,355,150943,15,Approved,4.9,4.3,486.97,No,13.1,4510.43
+2024-02-19,Q1-2024,Los Angeles,Business Loan,B,Mobile App,James Carter,483882,567,120602,2,Approved,3.6,4.1,55.04,Yes,18.28,7371.14
+2024-02-20,Q3-2023,Houston,Personal Loan,E,Partner Referral,James Carter,191908,754,98380,12,Declined,4.4,2.7,317.66,No,7.56,1209.02
+2024-02-21,Q2-2023,Chicago,Business Loan,B,Branch,David Kim,22264,351,63697,17,Approved,3.2,2.8,535.46,No,15.22,282.38
+2024-02-22,Q4-2024,Phoenix,Mortgage,E,Online Portal,Maria Lopez,164405,588,153542,12,Declined,4.6,4.9,358.43,No,11.44,1567.33
+2024-02-23,Q1-2024,Chicago,Auto Loan,A,Partner Referral,Maria Lopez,149761,759,245741,8,Approved,3.4,3.0,274.93,No,21.43,2674.48
+2024-02-24,Q3-2024,Phoenix,Credit Card,B,Online Portal,Robert Patel,442975,468,232679,5,Approved,3.0,3.0,158.32,Yes,18.12,6688.92
+2024-02-25,Q1-2024,Phoenix,Personal Loan,A,Online Portal,James Carter,388187,425,143059,2,Approved,4.1,2.8,53.89,Yes,13.17,4260.35
+2024-02-26,Q4-2023,New York,Credit Card,A,Online Portal,Maria Lopez,341548,627,105023,5,Approved,3.4,2.5,174.27,Yes,9.68,2755.15
+2024-02-27,Q4-2023,Phoenix,Credit Card,B,Partner Referral,Sarah Chen,61116,731,107758,7,Approved,3.0,4.1,181.12,No,8.46,430.87
+2024-02-28,Q3-2024,Phoenix,Credit Card,C,Mobile App,Maria Lopez,362106,348,217958,6,Approved,3.9,4.1,153.08,No,19.82,5980.78
+2024-02-29,Q1-2024,Houston,Auto Loan,B,Online Portal,David Kim,82629,412,229758,5,Approved,4.5,3.7,131.25,Yes,9.48,652.77
+2024-03-01,Q4-2023,Houston,Credit Card,A,Online Portal,Sarah Chen,313391,600,47909,4,Approved,4.2,4.2,115.67,Yes,18.05,4713.92
+2024-03-02,Q3-2023,Los Angeles,Auto Loan,D,Online Portal,Robert Patel,201349,472,68753,11,Declined,3.9,3.9,373.87,No,15.84,2657.81
+2024-03-03,Q3-2024,Los Angeles,Credit Card,B,Online Portal,James Carter,74038,650,147836,2,Approved,3.4,3.0,68.11,Yes,5.68,350.45
+2024-03-04,Q4-2023,New York,Credit Card,B,Online Portal,James Carter,260757,463,114947,3,Approved,4.0,3.5,94.04,Yes,19.22,4176.46
+2024-03-05,Q3-2024,New York,Personal Loan,B,Online Portal,Robert Patel,334127,631,36765,3,Approved,4.1,3.0,86.37,Yes,21.5,5986.44
+2024-03-06,Q1-2024,New York,Auto Loan,B,Online Portal,Sarah Chen,75538,513,136908,3,Approved,3.2,3.3,77.36,Yes,15.23,958.7
+2024-03-07,Q4-2024,New York,Business Loan,C,Online Portal,David Kim,117712,577,104889,4,Approved,4.5,3.4,115.51,Yes,12.56,1232.05
+2024-03-08,Q3-2023,Phoenix,Mortgage,C,Mobile App,David Kim,184230,350,141844,4,Approved,4.5,4.8,133.07,Yes,14.15,2172.38
+2024-03-09,Q4-2023,Phoenix,Mortgage,A,Branch,Sarah Chen,192376,623,196977,16,Pending,4.6,3.5,413.62,No,23.63,3788.2
+2024-03-10,Q2-2023,Phoenix,Credit Card,C,Online Portal,Maria Lopez,309557,384,168104,2,Approved,4.8,4.5,53.86,Yes,13.85,3572.8
+2024-03-11,Q2-2024,Phoenix,Credit Card,B,Online Portal,Maria Lopez,265599,524,104703,4,Approved,3.1,4.4,120.24,Yes,3.62,801.22
+2024-03-12,Q2-2024,New York,Personal Loan,A,Mobile App,David Kim,389813,370,157473,4,Approved,4.1,4.2,139.23,Yes,7.53,2446.08
+2024-03-13,Q1-2023,New York,Credit Card,A,Online Portal,Maria Lopez,393373,371,224612,3,Approved,4.0,4.5,99.68,Yes,4.11,1347.3
+2024-03-14,Q3-2023,Phoenix,Credit Card,A,Branch,Robert Patel,369313,612,232798,14,Approved,3.6,3.6,385.03,No,22.77,7007.71
+2024-03-15,Q1-2024,Chicago,Business Loan,B,Online Portal,David Kim,118313,650,99815,3,Approved,3.9,4.4,102.72,Yes,4.03,397.33
+2024-03-16,Q4-2024,Chicago,Business Loan,A,Online Portal,Sarah Chen,13015,727,155777,3,Approved,3.9,3.8,102.33,Yes,14.06,152.49
+2024-03-17,Q3-2023,Houston,Credit Card,A,Partner Referral,Maria Lopez,323404,681,243696,6,Approved,4.8,3.3,182.28,No,13.24,3568.22
+2024-03-18,Q4-2024,Phoenix,Mortgage,D,Branch,James Carter,404363,832,239947,19,Approved,3.2,3.7,483.81,No,3.79,1277.11
+2024-03-19,Q1-2023,Chicago,Mortgage,E,Branch,Sarah Chen,131834,609,135319,18,Under Review,3.9,2.7,478.41,No,8.99,987.66
+2024-03-20,Q4-2023,Chicago,Mortgage,A,Online Portal,Sarah Chen,238085,392,32741,3,Approved,4.6,3.6,83.25,Yes,14.23,2823.29
+2024-03-21,Q2-2023,Houston,Credit Card,B,Mobile App,David Kim,133885,314,233404,3,Approved,4.2,4.2,103.34,Yes,17.47,1949.14
+2024-03-22,Q3-2024,Los Angeles,Auto Loan,E,Branch,James Carter,326714,396,242477,18,Declined,3.1,2.8,514.66,No,12.83,3493.12
+2024-03-23,Q3-2023,Phoenix,Business Loan,B,Branch,Maria Lopez,19733,783,154879,16,Pending,4.1,5.0,425.7,No,23.1,379.86
+2024-03-24,Q3-2024,Phoenix,Auto Loan,B,Branch,James Carter,176700,520,146364,16,Approved,4.6,4.7,429.85,No,5.51,811.35
+2024-03-25,Q1-2024,New York,Credit Card,B,Branch,Sarah Chen,436410,786,211616,14,Approved,3.9,2.9,446.81,No,20.17,7335.32
+2024-03-26,Q3-2023,Los Angeles,Business Loan,E,Online Portal,James Carter,321872,717,182125,6,Under Review,4.2,4.6,197.97,No,9.14,2451.59
+2024-03-27,Q1-2023,Chicago,Business Loan,B,Online Portal,James Carter,319819,579,46881,4,Approved,3.3,4.7,120.79,Yes,10.41,2774.43
+2024-03-28,Q2-2023,Chicago,Business Loan,B,Online Portal,Maria Lopez,381998,346,203104,4,Approved,4.6,4.5,129.17,Yes,9.68,3081.45
+2024-03-29,Q4-2023,Houston,Mortgage,D,Online Portal,Maria Lopez,309784,823,26186,9,Declined,3.5,4.4,276.85,No,17.49,4515.1
+2024-03-30,Q1-2024,Chicago,Credit Card,A,Branch,James Carter,130869,634,73090,16,Approved,4.4,3.8,433.04,No,6.99,762.31
+2024-03-31,Q1-2024,Phoenix,Business Loan,B,Online Portal,Robert Patel,166818,847,64070,2,Approved,3.0,4.4,58.54,Yes,5.84,811.85
+2024-04-01,Q3-2024,Houston,Credit Card,B,Branch,Maria Lopez,70261,698,177865,14,Approved,4.2,3.1,359.91,No,14.11,826.15
+2024-04-02,Q4-2023,Chicago,Business Loan,A,Mobile App,James Carter,43145,439,58301,6,Pending,3.2,3.1,202.6,No,17.06,613.38
+2024-04-03,Q4-2023,Chicago,Business Loan,A,Mobile App,David Kim,266898,834,151437,2,Approved,4.3,4.3,50.4,Yes,8.96,1992.84
+2024-04-04,Q3-2023,New York,Personal Loan,B,Partner Referral,Sarah Chen,330688,790,70333,9,Approved,3.2,2.8,280.01,No,14.33,3948.97
+2024-04-05,Q4-2023,Houston,Personal Loan,A,Online Portal,James Carter,29577,465,213848,1,Approved,3.0,4.9,29.83,Yes,7.86,193.73
+2024-04-06,Q3-2024,Los Angeles,Auto Loan,C,Online Portal,Maria Lopez,277123,530,136846,4,Approved,4.0,3.7,117.16,Yes,14.0,3233.1
+2024-04-07,Q2-2023,Houston,Personal Loan,A,Online Portal,Sarah Chen,77743,645,159850,4,Approved,4.3,4.0,104.49,Yes,23.6,1528.95
+2024-04-08,Q1-2024,Chicago,Personal Loan,B,Branch,Robert Patel,345108,795,35832,16,Pending,3.5,2.6,458.99,No,4.94,1420.69
+2024-04-09,Q3-2024,Chicago,Business Loan,B,Online Portal,Robert Patel,495713,733,248220,4,Approved,3.0,2.9,128.08,Yes,9.58,3957.44
+2024-04-10,Q1-2024,New York,Personal Loan,A,Mobile App,Sarah Chen,467964,836,244649,3,Approved,4.5,3.3,102.72,Yes,18.05,7038.96
+2024-04-11,Q2-2024,Houston,Auto Loan,D,Mobile App,David Kim,168003,308,49440,11,Declined,4.6,2.9,313.52,No,4.95,693.01
+2024-04-12,Q2-2024,Phoenix,Auto Loan,E,Online Portal,James Carter,16610,665,239256,7,Under Review,4.5,4.6,176.99,No,6.08,84.16
+2024-04-13,Q1-2024,Los Angeles,Personal Loan,E,Branch,Sarah Chen,466838,328,67032,24,Declined,4.0,4.7,770.49,No,9.65,3754.16
+2024-04-14,Q4-2024,Houston,Personal Loan,B,Online Portal,Robert Patel,347871,750,139856,2,Pending,3.7,3.9,62.23,Yes,9.33,2704.7
+2024-04-15,Q2-2024,Phoenix,Mortgage,B,Mobile App,James Carter,26097,375,81733,4,Pending,3.9,3.6,138.24,Yes,22.26,484.1
+2024-04-16,Q2-2023,Los Angeles,Auto Loan,A,Branch,Robert Patel,410637,388,227856,16,Approved,4.8,2.7,415.32,No,6.28,2149.0
+2024-04-17,Q2-2024,Phoenix,Credit Card,E,Online Portal,Sarah Chen,349613,817,79494,7,Declined,4.8,4.5,177.62,No,5.72,1666.49
+2024-04-18,Q3-2024,Houston,Mortgage,A,Online Portal,Sarah Chen,127181,459,166178,5,Approved,4.4,4.0,172.3,Yes,17.51,1855.78
+2024-04-19,Q2-2024,Phoenix,Mortgage,B,Mobile App,James Carter,411687,486,28843,4,Approved,4.5,4.4,126.97,Yes,15.82,5427.41
+2024-04-20,Q4-2023,New York,Business Loan,D,Online Portal,Maria Lopez,361563,507,120287,11,Under Review,3.2,3.1,304.39,No,8.24,2482.73
+2024-04-21,Q2-2024,Houston,Credit Card,B,Branch,David Kim,151705,706,35366,16,Approved,4.7,4.3,544.97,No,19.08,2412.11
+2024-04-22,Q1-2024,Phoenix,Credit Card,C,Partner Referral,David Kim,54691,669,65274,7,Approved,3.9,3.8,179.11,No,19.35,881.89
+2024-04-23,Q2-2023,New York,Credit Card,D,Online Portal,James Carter,246906,658,184594,7,Declined,3.4,3.4,186.35,No,19.87,4088.35
+2024-04-24,Q4-2024,Phoenix,Credit Card,C,Online Portal,Sarah Chen,8624,602,229196,3,Approved,4.2,2.6,89.62,Yes,22.49,161.63
+2024-04-25,Q3-2024,Chicago,Business Loan,B,Online Portal,David Kim,443142,684,235781,5,Approved,4.7,4.7,160.8,Yes,18.72,6913.02
+2024-04-26,Q3-2024,Chicago,Credit Card,A,Mobile App,Sarah Chen,320642,440,244978,3,Approved,4.0,2.8,97.68,Yes,3.61,964.6
+2024-04-27,Q4-2024,Chicago,Business Loan,D,Online Portal,David Kim,397013,677,100798,10,Declined,4.3,3.1,317.13,No,7.84,2593.82
+2024-04-28,Q1-2023,Phoenix,Credit Card,E,Online Portal,Sarah Chen,238075,607,163129,8,Under Review,3.7,3.4,204.87,No,16.92,3356.86
+2024-04-29,Q3-2023,Houston,Credit Card,C,Branch,Sarah Chen,313571,729,187833,17,Approved,3.4,4.6,580.96,No,19.89,5197.44
+2024-04-30,Q4-2024,Phoenix,Mortgage,B,Branch,Sarah Chen,116128,615,153024,15,Approved,4.2,4.1,522.04,No,19.65,1901.6
+2024-05-01,Q4-2023,Houston,Mortgage,C,Branch,David Kim,252966,841,33959,15,Approved,4.9,3.9,386.64,No,10.49,2211.34
+2024-05-02,Q4-2024,New York,Auto Loan,A,Online Portal,Robert Patel,241748,408,151107,1,Approved,4.0,4.4,32.51,Yes,22.47,4526.73
+2024-05-03,Q4-2023,New York,Business Loan,C,Branch,David Kim,450595,318,234835,16,Approved,4.0,4.3,410.52,No,22.02,8268.42
+2024-05-04,Q3-2023,Phoenix,Mortgage,B,Mobile App,James Carter,100720,634,52926,3,Pending,3.8,4.1,93.02,Yes,19.92,1671.95
+2024-05-05,Q4-2023,Los Angeles,Auto Loan,A,Branch,Sarah Chen,93219,789,100623,14,Pending,3.5,4.9,412.3,No,23.72,1842.63
+2024-05-06,Q2-2023,Houston,Mortgage,E,Online Portal,Sarah Chen,430736,780,77073,7,Declined,4.7,2.6,212.75,No,12.72,4565.8
+2024-05-07,Q4-2024,Los Angeles,Business Loan,C,Mobile App,David Kim,317896,414,92933,4,Approved,3.7,4.2,130.18,Yes,3.83,1014.62
+2024-05-08,Q3-2023,Phoenix,Credit Card,B,Branch,Robert Patel,496937,566,31437,14,Approved,4.9,5.0,446.73,No,8.12,3362.61
+2024-05-09,Q2-2024,Los Angeles,Mortgage,D,Partner Referral,James Carter,124562,324,67323,11,Declined,4.6,3.3,377.35,No,7.23,750.49
+2024-05-10,Q3-2023,New York,Mortgage,B,Branch,James Carter,86273,458,113809,15,Approved,4.1,4.1,384.03,No,21.96,1578.8
+2024-05-11,Q3-2024,Los Angeles,Personal Loan,E,Online Portal,David Kim,364455,632,82053,10,Declined,3.3,3.6,275.0,No,23.87,7249.62
+2024-05-12,Q4-2024,New York,Personal Loan,B,Online Portal,David Kim,338868,746,139733,2,Approved,3.9,3.3,60.69,Yes,12.16,3433.86
+2024-05-13,Q1-2024,Los Angeles,Auto Loan,E,Branch,David Kim,8798,507,41854,24,Declined,4.9,2.5,649.6,No,18.56,136.08
+2024-05-14,Q1-2024,Houston,Auto Loan,B,Online Portal,David Kim,436642,674,224837,2,Approved,4.3,3.7,65.68,Yes,19.47,7084.52
+2024-05-15,Q3-2023,Houston,Business Loan,A,Branch,James Carter,430707,538,103407,15,Approved,3.5,4.8,395.1,No,16.2,5814.54
+2024-05-16,Q3-2024,Chicago,Business Loan,B,Online Portal,Robert Patel,421915,488,74241,3,Approved,3.5,2.8,93.95,Yes,12.7,4465.27
+2024-05-17,Q1-2024,Los Angeles,Business Loan,E,Online Portal,Sarah Chen,469123,542,61266,11,Under Review,4.5,3.2,332.12,No,20.73,8104.1
+2024-05-18,Q2-2024,Phoenix,Personal Loan,B,Mobile App,Maria Lopez,29440,726,236770,5,Approved,3.8,4.0,159.09,Yes,6.21,152.35
+2024-05-19,Q2-2023,Phoenix,Auto Loan,B,Online Portal,David Kim,208347,613,185499,4,Pending,4.9,4.7,116.28,Yes,4.53,786.51
+2024-05-20,Q3-2024,Los Angeles,Business Loan,D,Online Portal,James Carter,445250,476,175202,11,Declined,3.3,3.3,298.09,No,21.96,8148.08
+2024-05-21,Q2-2023,Chicago,Business Loan,D,Mobile App,Maria Lopez,467325,410,233771,8,Declined,4.9,3.3,220.22,No,14.49,5642.95
+2024-05-22,Q3-2023,Phoenix,Credit Card,A,Online Portal,David Kim,290028,612,150499,2,Approved,4.6,2.6,68.23,Yes,7.88,1904.52
+2024-05-23,Q2-2024,Phoenix,Auto Loan,C,Mobile App,Maria Lopez,58726,521,213851,4,Approved,3.0,2.6,138.23,Yes,18.29,895.08
+2024-05-24,Q3-2023,Los Angeles,Auto Loan,B,Branch,James Carter,164097,727,178609,16,Approved,3.7,4.1,482.13,No,19.0,2598.2
+2024-05-25,Q2-2023,Houston,Personal Loan,D,Online Portal,David Kim,213955,343,38542,10,Declined,4.6,4.8,338.12,No,15.62,2784.98
+2024-05-26,Q1-2023,Los Angeles,Personal Loan,A,Online Portal,Robert Patel,347491,308,164490,2,Approved,5.0,2.5,56.15,Yes,19.95,5777.04
+2024-05-27,Q3-2024,Chicago,Credit Card,C,Online Portal,Robert Patel,368607,459,160461,5,Approved,4.2,3.0,141.13,Yes,11.94,3667.64
+2024-05-28,Q1-2023,New York,Mortgage,C,Online Portal,Sarah Chen,402806,519,174083,5,Approved,4.3,3.2,147.42,Yes,14.61,4904.16
+2024-05-29,Q3-2024,Chicago,Business Loan,E,Mobile App,Robert Patel,255421,537,32985,13,Approved,3.5,4.6,423.07,No,6.74,1434.61
+2024-05-30,Q4-2023,Houston,Mortgage,A,Mobile App,Robert Patel,430939,837,55172,3,Approved,3.1,4.7,90.51,Yes,22.39,8040.6
+2024-05-31,Q3-2024,Houston,Auto Loan,A,Branch,David Kim,308548,631,217880,13,Approved,4.6,2.7,394.93,No,22.54,5795.56
+2024-06-01,Q2-2024,Chicago,Credit Card,A,Online Portal,Robert Patel,61092,699,33442,1,Approved,4.5,3.8,31.18,Yes,8.31,423.06
+2024-06-02,Q4-2024,Chicago,Auto Loan,E,Partner Referral,Sarah Chen,321048,483,143398,11,Declined,3.6,4.4,287.54,No,7.53,2014.58
+2024-06-03,Q3-2024,Los Angeles,Credit Card,C,Partner Referral,Sarah Chen,189190,764,57673,9,Under Review,3.2,3.2,279.22,No,23.2,3657.67
+2024-06-04,Q2-2024,New York,Auto Loan,B,Partner Referral,Robert Patel,88165,843,179961,5,Approved,4.5,3.7,145.14,Yes,5.31,390.13
+2024-06-05,Q1-2024,Chicago,Auto Loan,C,Online Portal,Robert Patel,26442,492,51606,2,Approved,3.3,3.4,53.79,Yes,16.08,354.32
+2024-06-06,Q4-2024,Chicago,Mortgage,B,Online Portal,David Kim,26682,538,203348,4,Pending,3.5,3.7,101.59,Yes,22.16,492.73
+2024-06-07,Q4-2023,New York,Credit Card,A,Mobile App,James Carter,342707,804,146493,3,Approved,3.7,2.6,79.69,Yes,16.69,4766.48
+2024-06-08,Q3-2023,Los Angeles,Personal Loan,A,Branch,Sarah Chen,157523,354,85853,15,Pending,3.1,4.2,445.78,No,21.41,2810.47
+2024-06-09,Q1-2023,New York,Credit Card,A,Branch,Maria Lopez,283782,621,67233,17,Approved,3.0,4.5,506.73,No,12.57,2972.62
+2024-06-10,Q1-2024,Houston,Personal Loan,A,Branch,Robert Patel,68757,326,164208,16,Approved,3.3,3.7,510.52,No,14.95,856.6
+2024-06-11,Q4-2024,New York,Business Loan,A,Branch,David Kim,476617,513,29866,14,Approved,4.1,4.1,449.3,No,10.27,4079.05
+2024-06-12,Q4-2024,New York,Credit Card,B,Mobile App,James Carter,400848,477,151272,4,Approved,3.6,3.9,118.68,Yes,22.37,7472.47
+2024-06-13,Q4-2023,New York,Auto Loan,C,Online Portal,David Kim,242351,724,35093,4,Approved,3.0,3.1,127.82,Yes,12.57,2538.63
+2024-06-14,Q1-2023,Phoenix,Personal Loan,B,Mobile App,David Kim,184002,498,117964,4,Approved,4.7,3.4,101.27,Yes,6.21,952.21
+2024-06-15,Q1-2024,Chicago,Auto Loan,B,Online Portal,Sarah Chen,62436,426,127014,3,Approved,3.0,4.8,84.35,Yes,6.95,361.61
+2024-06-16,Q3-2024,Chicago,Business Loan,B,Online Portal,Robert Patel,128438,849,87714,3,Approved,4.2,5.0,95.96,Yes,14.78,1581.93
+2024-06-17,Q4-2024,Chicago,Auto Loan,B,Online Portal,James Carter,324308,354,52536,2,Approved,4.9,3.2,52.45,Yes,15.45,4175.47
+2024-06-18,Q1-2023,New York,Auto Loan,C,Branch,Robert Patel,46843,323,131804,17,Declined,4.1,4.7,485.07,No,7.99,311.9
+2024-06-19,Q1-2024,Phoenix,Mortgage,C,Branch,Robert Patel,297567,692,80786,17,Under Review,4.2,3.5,503.6,No,17.62,4369.28
+2024-06-20,Q1-2023,Los Angeles,Mortgage,B,Mobile App,David Kim,419439,536,108931,4,Approved,3.6,4.8,132.33,Yes,23.79,8315.38
+2024-06-21,Q1-2024,Phoenix,Business Loan,B,Mobile App,Maria Lopez,156631,511,180211,4,Approved,4.0,3.9,132.25,Yes,5.35,698.31
+2024-06-22,Q2-2023,New York,Personal Loan,D,Online Portal,David Kim,451372,734,88938,7,Declined,4.2,2.8,230.76,No,5.64,2121.45
+2024-06-23,Q2-2024,New York,Mortgage,D,Mobile App,Robert Patel,331436,618,239868,10,Under Review,3.1,4.6,285.03,No,4.07,1124.12
+2024-06-24,Q1-2023,Los Angeles,Business Loan,C,Online Portal,David Kim,180509,309,80975,5,Declined,3.9,2.8,144.58,Yes,21.63,3253.67
+2024-06-25,Q2-2023,Los Angeles,Personal Loan,D,Branch,Maria Lopez,491429,401,124009,19,Declined,3.5,4.0,477.78,No,16.14,6609.72
+2024-06-26,Q3-2023,Chicago,Personal Loan,D,Online Portal,Sarah Chen,300240,809,193857,10,Declined,4.7,4.0,268.16,No,7.59,1899.02
+2024-06-27,Q4-2024,Chicago,Mortgage,A,Partner Referral,Robert Patel,272254,565,95225,5,Approved,4.1,4.0,125.65,Yes,22.93,5202.32
+2024-06-28,Q4-2023,Houston,Business Loan,D,Mobile App,James Carter,368338,329,113781,8,Declined,4.2,3.7,255.88,No,19.35,5939.45
+2024-06-29,Q1-2024,Los Angeles,Credit Card,A,Branch,Sarah Chen,118970,485,91769,14,Approved,4.5,4.4,421.17,No,16.92,1677.48
+2024-06-30,Q3-2024,New York,Business Loan,B,Branch,David Kim,162900,687,219045,14,Approved,4.8,2.6,459.88,No,14.53,1972.45
+2024-07-01,Q3-2023,Houston,Mortgage,A,Mobile App,Robert Patel,289008,807,230436,6,Approved,4.0,3.6,178.47,No,16.0,3853.44
+2024-07-02,Q3-2024,Los Angeles,Personal Loan,C,Online Portal,James Carter,91078,699,37211,4,Approved,4.3,2.8,139.63,Yes,23.5,1783.61
+2024-07-03,Q2-2024,Houston,Personal Loan,B,Online Portal,Sarah Chen,404934,498,43085,3,Approved,3.4,4.3,95.66,Yes,3.98,1343.03
+2024-07-04,Q1-2024,Los Angeles,Mortgage,A,Online Portal,James Carter,316135,763,214407,3,Approved,3.3,4.9,100.26,Yes,12.49,3290.44
+2024-07-05,Q3-2023,Chicago,Business Loan,B,Online Portal,Sarah Chen,378208,369,62914,4,Approved,3.9,3.5,116.92,Yes,21.17,6672.22
+2024-07-06,Q2-2024,New York,Auto Loan,A,Branch,David Kim,234455,529,170026,16,Approved,4.2,4.9,400.45,No,12.04,2352.37
+2024-07-07,Q3-2024,Chicago,Credit Card,A,Mobile App,Maria Lopez,81051,737,81830,5,Approved,3.9,3.0,172.04,Yes,7.68,518.73
+2024-07-08,Q1-2024,New York,Credit Card,B,Online Portal,Maria Lopez,190949,372,153896,2,Approved,3.4,4.1,68.38,Yes,10.22,1626.25
+2024-07-09,Q3-2023,Houston,Auto Loan,C,Branch,James Carter,151770,368,230812,16,Declined,4.1,4.7,503.21,No,5.0,632.38
+2024-07-10,Q1-2024,Phoenix,Business Loan,A,Branch,Robert Patel,462285,417,106571,13,Approved,3.6,4.8,344.24,No,14.98,5770.86
+2024-07-11,Q2-2023,Los Angeles,Credit Card,A,Mobile App,David Kim,92966,621,82037,4,Approved,4.8,3.9,102.35,Yes,18.74,1451.82
+2024-07-12,Q1-2023,Phoenix,Mortgage,B,Online Portal,David Kim,250593,602,124638,4,Approved,4.1,4.0,106.57,Yes,10.27,2144.66
+2024-07-13,Q3-2024,Los Angeles,Credit Card,B,Branch,Maria Lopez,355980,670,115280,14,Approved,3.1,3.5,457.83,No,20.44,6063.53
+2024-07-14,Q2-2024,Houston,Personal Loan,B,Partner Referral,David Kim,79916,798,191053,5,Approved,3.9,4.7,157.38,Yes,21.92,1459.8
+2024-07-15,Q1-2023,Phoenix,Auto Loan,C,Mobile App,James Carter,384165,614,158647,6,Approved,3.9,3.2,163.41,No,22.43,7180.68
+2024-07-16,Q3-2023,Houston,Auto Loan,A,Online Portal,James Carter,227102,417,197913,3,Approved,4.8,4.9,93.01,Yes,14.51,2746.04
+2024-07-17,Q4-2024,Phoenix,Credit Card,B,Online Portal,David Kim,319895,633,244690,3,Approved,4.9,4.5,81.67,Yes,7.8,2079.32
+2024-07-18,Q4-2023,Phoenix,Personal Loan,A,Branch,James Carter,364766,549,95129,17,Approved,5.0,4.8,446.07,No,12.13,3687.18
+2024-07-19,Q2-2023,Houston,Mortgage,C,Branch,Maria Lopez,463244,523,53416,17,Approved,3.1,3.7,439.5,No,17.48,6747.92
+2024-07-20,Q4-2024,Houston,Auto Loan,B,Mobile App,David Kim,347718,817,60129,3,Approved,3.8,4.9,83.01,Yes,11.71,3393.15
+2024-07-21,Q2-2023,Los Angeles,Credit Card,B,Online Portal,David Kim,477525,758,193535,4,Approved,4.2,2.6,121.63,Yes,13.61,5415.93
+2024-07-22,Q1-2023,New York,Credit Card,A,Online Portal,David Kim,329410,650,56785,2,Pending,3.6,3.3,64.12,Yes,5.48,1504.31
+2024-07-23,Q3-2024,Phoenix,Auto Loan,A,Online Portal,Maria Lopez,338531,677,85026,3,Approved,3.4,4.2,95.37,Yes,7.7,2172.24
+2024-07-24,Q3-2024,Phoenix,Credit Card,A,Branch,James Carter,436198,764,121866,14,Approved,4.1,2.7,404.31,No,3.94,1432.18
+2024-07-25,Q1-2023,Los Angeles,Business Loan,C,Branch,James Carter,6523,716,140822,15,Approved,4.4,4.0,403.42,No,9.29,50.5
+2024-07-26,Q3-2024,Houston,Mortgage,B,Online Portal,David Kim,331007,403,190606,2,Approved,4.0,4.1,61.35,Yes,12.0,3310.07
+2024-07-27,Q2-2023,New York,Auto Loan,B,Branch,David Kim,19737,345,89305,14,Pending,5.0,3.0,381.57,No,6.34,104.28
+2024-07-28,Q3-2024,Phoenix,Auto Loan,D,Online Portal,Maria Lopez,375265,355,167467,9,Declined,5.0,2.9,306.21,No,15.2,4753.36
+2024-07-29,Q4-2023,Chicago,Business Loan,A,Branch,Robert Patel,249637,832,172504,13,Approved,4.4,2.9,404.55,No,8.35,1737.06
+2024-07-30,Q4-2023,Los Angeles,Credit Card,B,Branch,David Kim,150155,658,241642,16,Approved,4.9,4.3,508.71,No,6.84,855.88
+2024-07-31,Q4-2024,Houston,Auto Loan,C,Online Portal,David Kim,104408,509,179921,4,Under Review,4.6,3.2,128.32,Yes,7.09,616.88
+2024-08-01,Q1-2024,New York,Mortgage,C,Mobile App,David Kim,392754,702,31456,6,Approved,4.4,2.6,161.89,No,15.79,5167.99
+2024-08-02,Q1-2024,Chicago,Credit Card,A,Online Portal,James Carter,429923,430,65456,2,Approved,5.0,2.8,68.9,Yes,10.1,3618.52
+2024-08-03,Q4-2024,Chicago,Mortgage,B,Online Portal,David Kim,359081,461,149710,2,Approved,4.6,2.7,61.52,Yes,12.67,3791.3
+2024-08-04,Q4-2023,Chicago,Mortgage,C,Online Portal,Robert Patel,481715,769,34935,5,Declined,3.8,3.1,150.42,Yes,9.68,3885.83
+2024-08-05,Q1-2024,Phoenix,Credit Card,E,Online Portal,David Kim,390084,619,241268,8,Declined,3.0,2.5,208.25,No,12.92,4199.9
+2024-08-06,Q2-2023,Houston,Business Loan,B,Online Portal,David Kim,289658,402,36864,2,Approved,3.9,2.7,55.98,Yes,14.02,3384.17
+2024-08-07,Q1-2024,Houston,Business Loan,B,Online Portal,James Carter,122314,394,139441,5,Approved,3.6,3.8,142.63,Yes,15.15,1544.21
+2024-08-08,Q3-2023,Chicago,Auto Loan,B,Online Portal,James Carter,357287,336,133146,4,Approved,4.4,3.4,117.81,Yes,9.58,2852.34
+2024-08-09,Q4-2024,Los Angeles,Auto Loan,B,Mobile App,Robert Patel,100186,575,178936,5,Approved,3.2,3.2,164.71,Yes,12.41,1036.09
+2024-08-10,Q1-2024,Houston,Mortgage,D,Branch,Sarah Chen,175550,742,86128,23,Declined,4.9,4.5,610.5,No,11.69,1710.15
+2024-08-11,Q4-2024,Houston,Personal Loan,E,Mobile App,David Kim,159838,813,108000,9,Declined,4.5,3.8,291.08,No,10.57,1407.91
+2024-08-12,Q4-2023,Los Angeles,Credit Card,B,Online Portal,James Carter,30799,837,112567,2,Approved,5.0,3.4,55.2,Yes,23.98,615.47
+2024-08-13,Q3-2023,Houston,Auto Loan,E,Branch,James Carter,472898,749,220198,19,Declined,3.2,3.6,614.67,No,21.76,8575.22
+2024-08-14,Q2-2024,Chicago,Business Loan,A,Online Portal,Maria Lopez,41410,551,201797,5,Approved,4.5,2.8,137.15,Yes,14.05,484.84
+2024-08-15,Q4-2023,Los Angeles,Mortgage,C,Mobile App,Sarah Chen,407855,748,128103,5,Approved,3.9,4.2,127.26,Yes,15.64,5315.71
+2024-08-16,Q1-2023,Los Angeles,Personal Loan,A,Branch,Robert Patel,243792,470,39873,14,Approved,4.8,3.2,351.27,No,8.4,1706.54
+2024-08-17,Q1-2023,Phoenix,Mortgage,B,Mobile App,Robert Patel,402967,341,26461,2,Approved,4.4,2.8,60.85,Yes,13.0,4365.48
+2024-08-18,Q1-2023,Chicago,Personal Loan,D,Online Portal,Maria Lopez,324539,646,36739,8,Declined,4.2,3.3,206.8,No,20.08,5430.62
+2024-08-19,Q4-2024,New York,Business Loan,A,Online Portal,Sarah Chen,335629,542,225179,3,Approved,3.1,5.0,77.67,Yes,11.16,3121.35
+2024-08-20,Q2-2023,Phoenix,Personal Loan,A,Online Portal,James Carter,463254,837,159240,1,Approved,3.6,4.4,30.97,Yes,19.58,7558.76
+2024-08-21,Q4-2024,Chicago,Auto Loan,B,Mobile App,Sarah Chen,382503,624,219218,2,Approved,4.5,2.9,54.02,Yes,18.57,5919.23
+2024-08-22,Q2-2024,Los Angeles,Credit Card,A,Branch,Sarah Chen,141008,496,59245,14,Approved,3.3,4.9,475.23,No,5.75,675.66
+2024-08-23,Q2-2024,Phoenix,Credit Card,E,Branch,Maria Lopez,308778,779,39050,21,Declined,3.6,3.4,692.5,No,12.09,3110.94
+2024-08-24,Q2-2024,Houston,Personal Loan,B,Online Portal,David Kim,74134,715,113508,4,Approved,4.5,4.5,125.75,Yes,3.65,225.49
+2024-08-25,Q4-2023,Houston,Business Loan,C,Branch,Maria Lopez,366956,799,246637,14,Approved,4.6,4.1,434.58,No,16.71,5109.86
+2024-08-26,Q1-2024,Los Angeles,Mortgage,A,Online Portal,Robert Patel,15004,562,202428,5,Pending,3.0,4.1,142.92,Yes,17.85,223.18
+2024-08-27,Q2-2024,Houston,Credit Card,C,Branch,Sarah Chen,381343,421,55942,16,Approved,3.9,4.5,504.79,No,21.61,6867.35
+2024-08-28,Q3-2023,Chicago,Personal Loan,E,Partner Referral,James Carter,492558,552,146803,11,Approved,4.3,4.4,377.68,No,18.75,7696.22
+2024-08-29,Q3-2023,Los Angeles,Business Loan,C,Partner Referral,Sarah Chen,393434,493,172416,8,Approved,4.5,5.0,209.51,No,4.43,1452.43
+2024-08-30,Q1-2024,Phoenix,Mortgage,C,Mobile App,Maria Lopez,164266,804,236863,4,Declined,4.7,4.4,123.08,Yes,23.69,3242.88
+2024-08-31,Q4-2024,Phoenix,Personal Loan,B,Mobile App,Robert Patel,342902,556,155532,2,Approved,3.3,4.9,69.56,Yes,23.36,6675.16
+2024-09-01,Q1-2023,Chicago,Mortgage,D,Online Portal,Maria Lopez,406925,356,173025,6,Declined,5.0,2.5,170.73,No,21.15,7172.05
+2024-09-02,Q1-2023,New York,Business Loan,A,Branch,Robert Patel,297274,589,56992,17,Approved,4.6,2.5,438.75,No,5.39,1335.26
+2024-09-03,Q4-2023,Phoenix,Credit Card,B,Mobile App,Sarah Chen,479344,542,246999,3,Approved,3.5,4.3,78.03,Yes,22.58,9019.66
+2024-09-04,Q2-2023,New York,Auto Loan,A,Branch,Sarah Chen,108150,748,213365,16,Approved,4.3,3.3,469.98,No,22.08,1989.96
+2024-09-05,Q4-2024,Chicago,Credit Card,A,Online Portal,James Carter,105509,395,35429,3,Approved,4.8,3.0,94.7,Yes,6.29,553.04
+2024-09-06,Q3-2024,Phoenix,Mortgage,C,Online Portal,David Kim,142371,557,202643,5,Approved,4.7,4.8,166.91,Yes,17.41,2065.57
+2024-09-07,Q2-2023,Phoenix,Credit Card,C,Mobile App,David Kim,37640,365,69211,5,Declined,4.5,2.9,126.97,Yes,19.98,626.71
+2024-09-08,Q4-2023,New York,Business Loan,B,Branch,David Kim,10932,840,195973,13,Approved,3.0,4.6,343.26,No,4.48,40.81
+2024-09-09,Q3-2024,Houston,Mortgage,A,Online Portal,James Carter,240894,369,141294,5,Approved,4.6,3.2,174.12,Yes,3.86,774.88
+2024-09-10,Q1-2024,Houston,Business Loan,D,Partner Referral,Sarah Chen,226551,330,240365,9,Declined,3.4,3.7,228.96,No,22.08,4168.54
+2024-09-11,Q3-2023,Houston,Auto Loan,A,Mobile App,Robert Patel,197977,455,105708,4,Approved,3.5,3.5,101.71,Yes,16.56,2732.08
+2024-09-12,Q4-2024,Los Angeles,Business Loan,B,Online Portal,Robert Patel,359000,346,98132,3,Approved,3.6,3.5,103.26,Yes,12.52,3745.57
+2024-09-13,Q3-2023,Houston,Credit Card,A,Online Portal,Maria Lopez,142751,605,78870,3,Approved,3.7,3.7,78.68,Yes,17.61,2094.87
+2024-09-14,Q1-2024,Phoenix,Personal Loan,A,Online Portal,Robert Patel,43616,536,89593,3,Pending,3.8,2.7,96.64,Yes,18.16,660.06
+2024-09-15,Q2-2023,Houston,Auto Loan,D,Mobile App,James Carter,107241,536,38616,10,Declined,4.3,3.7,346.38,No,22.23,1986.64
+2024-09-16,Q3-2023,Los Angeles,Auto Loan,C,Mobile App,Robert Patel,239794,731,60874,6,Approved,4.4,4.0,195.88,No,21.25,4246.35
+2024-09-17,Q2-2023,Chicago,Personal Loan,B,Online Portal,David Kim,51903,519,227362,3,Approved,3.6,4.1,97.23,Yes,13.71,592.99
+2024-09-18,Q1-2023,New York,Business Loan,B,Online Portal,Sarah Chen,242190,747,162857,4,Approved,3.1,3.9,127.53,Yes,5.71,1152.42
+2024-09-19,Q1-2023,Phoenix,Personal Loan,C,Online Portal,James Carter,289878,605,88555,2,Declined,3.4,3.4,50.59,Yes,10.43,2519.52
+2024-09-20,Q2-2024,Houston,Business Loan,D,Online Portal,Sarah Chen,55101,722,36414,12,Under Review,4.2,2.8,397.08,No,5.05,231.88
+2024-09-21,Q3-2023,Phoenix,Mortgage,C,Branch,Sarah Chen,470287,666,147503,16,Approved,4.1,4.2,505.16,No,22.86,8958.97
+2024-09-22,Q2-2023,Houston,Personal Loan,B,Mobile App,Robert Patel,378813,508,214700,6,Approved,3.1,3.1,162.64,No,13.04,4116.43
+2024-09-23,Q4-2024,New York,Mortgage,C,Online Portal,Maria Lopez,85743,781,232755,4,Under Review,4.5,2.7,103.75,Yes,20.79,1485.5
+2024-09-24,Q4-2024,Phoenix,Business Loan,D,Mobile App,Robert Patel,116569,770,213006,10,Declined,3.9,3.2,339.88,No,20.55,1996.24
+2024-09-25,Q1-2024,Los Angeles,Credit Card,B,Mobile App,Sarah Chen,267093,828,49809,3,Approved,4.6,2.6,99.06,Yes,16.9,3761.56
+2024-09-26,Q4-2023,Los Angeles,Mortgage,A,Online Portal,James Carter,158690,431,125913,3,Approved,3.5,2.7,84.19,Yes,20.92,2766.5
+2024-09-27,Q3-2024,Houston,Credit Card,B,Partner Referral,Maria Lopez,323933,524,116882,7,Approved,3.8,4.5,186.96,No,6.93,1870.71
+2024-09-28,Q1-2024,New York,Mortgage,A,Online Portal,David Kim,185288,559,160054,3,Approved,4.9,4.1,89.79,Yes,15.55,2401.02
+2024-09-29,Q1-2023,Phoenix,Business Loan,A,Online Portal,Robert Patel,343154,437,157725,1,Approved,4.2,4.9,31.99,Yes,3.69,1055.2
+2024-09-30,Q3-2024,Phoenix,Auto Loan,C,Mobile App,Sarah Chen,421165,619,30082,3,Approved,3.4,4.4,87.14,Yes,10.98,3853.66
+2024-10-01,Q4-2023,Los Angeles,Mortgage,A,Online Portal,Robert Patel,221036,537,222540,3,Approved,4.5,3.0,90.37,Yes,10.56,1945.12
+2024-10-02,Q1-2024,Phoenix,Personal Loan,C,Branch,Robert Patel,428505,571,114073,15,Approved,4.6,2.7,471.4,No,21.12,7541.69
+2024-10-03,Q1-2024,Phoenix,Personal Loan,D,Mobile App,Maria Lopez,42752,426,128418,7,Declined,4.8,3.8,191.95,No,14.88,530.12
+2024-10-04,Q3-2023,Chicago,Credit Card,A,Branch,James Carter,155322,665,151665,14,Approved,3.2,3.7,470.62,No,6.27,811.56
+2024-10-05,Q3-2024,Los Angeles,Business Loan,D,Partner Referral,Sarah Chen,218310,687,110148,12,Declined,3.2,4.0,310.24,No,17.18,3125.47
+2024-10-06,Q2-2024,Los Angeles,Personal Loan,A,Online Portal,Maria Lopez,224153,817,104820,3,Approved,4.7,3.2,79.03,Yes,14.67,2740.27
+2024-10-07,Q2-2023,New York,Business Loan,C,Online Portal,David Kim,306551,355,227781,4,Approved,4.5,3.9,118.18,Yes,9.32,2380.88
+2024-10-08,Q1-2024,Chicago,Auto Loan,B,Online Portal,Sarah Chen,247654,678,161819,1,Approved,4.4,2.9,32.11,Yes,12.02,2480.67
+2024-10-09,Q3-2023,Chicago,Business Loan,C,Branch,James Carter,29738,458,193723,17,Approved,5.0,3.1,495.1,No,13.2,327.12
+2024-10-10,Q3-2023,Houston,Credit Card,C,Online Portal,Sarah Chen,353825,785,248517,3,Approved,3.5,2.6,85.14,Yes,7.84,2311.66
+2024-10-11,Q4-2024,Phoenix,Auto Loan,B,Partner Referral,James Carter,216004,437,195637,5,Approved,3.3,3.9,163.35,Yes,11.47,2064.64
+2024-10-12,Q3-2023,Houston,Credit Card,A,Mobile App,David Kim,156987,503,51734,3,Approved,3.2,4.8,97.5,Yes,15.98,2090.54
+2024-10-13,Q1-2023,Phoenix,Business Loan,A,Online Portal,Robert Patel,169709,454,239353,3,Pending,3.6,3.1,81.49,Yes,12.13,1715.48
+2024-10-14,Q1-2023,Phoenix,Personal Loan,C,Mobile App,Robert Patel,304127,779,36128,6,Approved,3.4,3.6,204.75,No,9.12,2311.37
+2024-10-15,Q2-2024,Los Angeles,Mortgage,A,Online Portal,Robert Patel,117308,350,52888,3,Approved,4.7,4.8,99.72,Yes,4.29,419.38
+2024-10-16,Q2-2023,Houston,Auto Loan,B,Mobile App,James Carter,328659,427,42251,5,Approved,5.0,3.2,129.87,Yes,15.2,4163.01
+2024-10-17,Q2-2023,Houston,Business Loan,A,Mobile App,Maria Lopez,12460,722,25497,2,Approved,4.6,3.6,63.66,Yes,22.54,234.04
+2024-10-18,Q3-2024,Chicago,Auto Loan,C,Mobile App,Sarah Chen,122408,812,198410,5,Under Review,4.5,3.5,159.22,Yes,23.7,2417.56
+2024-10-19,Q3-2024,Houston,Personal Loan,B,Branch,Robert Patel,262175,510,193366,17,Approved,3.8,3.6,516.99,No,13.94,3045.6
+2024-10-20,Q3-2024,Chicago,Credit Card,A,Branch,Maria Lopez,228029,641,156983,17,Pending,4.2,3.2,472.12,No,7.25,1377.68
+2024-10-21,Q2-2024,Los Angeles,Auto Loan,A,Online Portal,David Kim,428931,413,138912,2,Approved,4.7,4.2,54.64,Yes,15.55,5558.23
+2024-10-22,Q4-2023,Phoenix,Personal Loan,B,Branch,Maria Lopez,294949,485,167400,14,Approved,4.1,3.5,447.42,No,7.62,1872.93
+2024-10-23,Q2-2024,Phoenix,Auto Loan,D,Branch,David Kim,456195,494,146156,21,Declined,4.2,4.3,626.95,No,16.6,6310.7
+2024-10-24,Q2-2024,Houston,Credit Card,B,Online Portal,Robert Patel,403407,745,29457,4,Approved,4.1,4.2,134.28,Yes,16.75,5630.89
+2024-10-25,Q1-2024,New York,Personal Loan,A,Online Portal,James Carter,464054,647,230369,3,Approved,4.0,4.4,90.31,Yes,21.44,8291.1
+2024-10-26,Q4-2023,Phoenix,Business Loan,D,Mobile App,Sarah Chen,294074,561,223983,10,Declined,3.3,3.9,310.14,No,10.35,2536.39
+2024-10-27,Q4-2024,Los Angeles,Mortgage,E,Online Portal,James Carter,13996,772,153012,9,Declined,3.5,3.2,250.0,No,4.6,53.65
+2024-10-28,Q1-2023,Phoenix,Personal Loan,A,Mobile App,Sarah Chen,406259,611,37836,4,Approved,3.2,4.3,136.91,Yes,22.58,7644.44
+2024-10-29,Q4-2023,Phoenix,Personal Loan,A,Online Portal,Robert Patel,69613,733,42916,2,Approved,4.6,2.7,65.43,Yes,22.57,1309.3
+2024-10-30,Q4-2024,Los Angeles,Auto Loan,A,Online Portal,Sarah Chen,354805,810,37630,5,Approved,4.5,3.5,139.51,Yes,10.29,3042.45
+2024-10-31,Q3-2023,Phoenix,Personal Loan,A,Mobile App,David Kim,433685,474,82778,2,Approved,4.0,3.1,62.65,Yes,3.81,1376.95
+2024-11-01,Q3-2024,Chicago,Personal Loan,B,Mobile App,Robert Patel,479667,308,186539,2,Approved,3.4,3.8,66.34,Yes,4.21,1682.83
+2024-11-02,Q1-2023,New York,Auto Loan,C,Online Portal,Sarah Chen,125423,357,77413,5,Approved,3.5,4.7,167.07,Yes,22.3,2330.78
+2024-11-03,Q3-2023,Los Angeles,Business Loan,A,Branch,James Carter,243073,506,171944,15,Approved,3.9,3.9,420.33,No,19.06,3860.81
+2024-11-04,Q3-2023,New York,Business Loan,A,Online Portal,Robert Patel,99351,841,53499,4,Approved,4.4,3.1,130.9,Yes,22.96,1900.92
+2024-11-05,Q2-2023,Phoenix,Business Loan,A,Online Portal,David Kim,192466,483,105950,1,Approved,3.3,3.7,32.38,Yes,16.99,2725.0
+2024-11-06,Q1-2024,Los Angeles,Auto Loan,A,Mobile App,Robert Patel,371206,320,109810,4,Approved,3.5,3.6,105.46,Yes,15.21,4705.04
+2024-11-07,Q2-2023,Chicago,Credit Card,A,Mobile App,Maria Lopez,285889,339,154066,3,Approved,3.7,3.6,85.47,Yes,22.1,5265.12
+2024-11-08,Q3-2023,Chicago,Mortgage,E,Online Portal,Sarah Chen,435008,572,43479,8,Declined,3.1,4.5,202.56,No,18.1,6561.37
+2024-11-09,Q3-2023,Los Angeles,Auto Loan,E,Branch,Robert Patel,226884,336,28664,20,Declined,4.6,3.9,633.02,No,23.31,4407.22
+2024-11-10,Q1-2023,Los Angeles,Credit Card,D,Online Portal,Sarah Chen,354533,363,181521,7,Under Review,3.0,2.6,214.45,No,11.45,3382.84
+2024-11-11,Q1-2023,New York,Auto Loan,E,Mobile App,David Kim,220720,849,218211,11,Under Review,3.6,3.0,358.44,No,3.8,698.95
+2024-11-12,Q3-2024,Houston,Auto Loan,A,Online Portal,David Kim,233688,741,155162,3,Approved,4.0,2.8,80.06,Yes,7.8,1518.97
+2024-11-13,Q3-2024,New York,Personal Loan,C,Online Portal,Sarah Chen,197076,626,233160,4,Approved,5.0,3.7,120.53,Yes,12.96,2128.42
+2024-11-14,Q3-2023,New York,Personal Loan,B,Online Portal,Robert Patel,53636,337,152056,4,Approved,3.8,2.8,128.1,Yes,5.56,248.51
+2024-11-15,Q4-2023,Phoenix,Business Loan,E,Online Portal,James Carter,106361,475,61931,8,Under Review,3.2,3.4,229.17,No,7.25,642.6
+2024-11-16,Q1-2024,Chicago,Auto Loan,D,Online Portal,Robert Patel,254783,817,92739,12,Under Review,4.2,3.5,335.23,No,7.11,1509.59
+2024-11-17,Q1-2023,New York,Credit Card,B,Online Portal,David Kim,181028,583,112125,1,Approved,4.0,4.0,33.69,Yes,12.16,1834.42
+2024-11-18,Q2-2024,New York,Business Loan,B,Partner Referral,James Carter,385534,612,75024,7,Approved,3.3,4.1,225.2,No,23.3,7485.79
+2024-11-19,Q3-2023,Los Angeles,Personal Loan,B,Branch,David Kim,372577,425,243731,16,Pending,4.8,4.6,448.13,No,3.67,1139.46
+2024-11-20,Q1-2023,Los Angeles,Auto Loan,B,Mobile App,David Kim,439820,363,235587,4,Approved,3.7,4.6,124.73,Yes,22.97,8418.89
+2024-11-21,Q4-2024,Phoenix,Auto Loan,B,Online Portal,James Carter,175488,818,151600,5,Approved,4.7,3.2,138.44,Yes,10.34,1512.12
+2024-11-22,Q3-2024,Los Angeles,Personal Loan,A,Branch,David Kim,87987,651,173022,13,Approved,4.1,4.4,419.29,No,17.91,1313.21
+2024-11-23,Q1-2023,Chicago,Mortgage,C,Partner Referral,Robert Patel,218260,600,34392,6,Approved,3.5,4.9,188.23,No,12.89,2344.48
+2024-11-24,Q1-2023,Phoenix,Auto Loan,E,Online Portal,Sarah Chen,158855,701,194619,11,Declined,4.4,3.9,383.83,No,8.14,1077.57
+2024-11-25,Q4-2023,Houston,Mortgage,C,Online Portal,Maria Lopez,416977,350,172046,2,Under Review,3.9,4.4,61.57,Yes,6.13,2130.06
+2024-11-26,Q4-2023,Houston,Personal Loan,B,Online Portal,Sarah Chen,405301,456,143181,3,Approved,3.3,2.5,96.46,Yes,3.58,1209.15
+2024-11-27,Q2-2023,Houston,Credit Card,E,Mobile App,James Carter,316853,550,118054,7,Under Review,3.0,2.6,220.78,No,5.09,1343.98
+2024-11-28,Q1-2023,Los Angeles,Business Loan,C,Mobile App,James Carter,483790,704,179674,3,Approved,4.5,2.7,104.58,Yes,12.57,5067.7
+2024-11-29,Q2-2024,New York,Auto Loan,C,Online Portal,David Kim,63088,739,94296,4,Approved,4.1,3.5,126.24,Yes,18.48,971.56
+2024-11-30,Q4-2024,Chicago,Mortgage,D,Mobile App,David Kim,21618,500,213825,10,Declined,3.4,2.7,290.72,No,23.77,428.22
+2024-12-01,Q4-2023,Los Angeles,Credit Card,A,Branch,James Carter,453161,748,90962,13,Approved,3.9,2.7,451.73,No,19.88,7507.37
+2024-12-02,Q2-2024,Phoenix,Business Loan,D,Online Portal,Sarah Chen,90769,724,205367,9,Declined,3.4,2.6,277.28,No,17.42,1317.66
+2024-12-03,Q4-2023,New York,Mortgage,D,Online Portal,Sarah Chen,155742,487,241688,8,Declined,4.5,2.9,261.45,No,17.64,2289.41
+2024-12-04,Q2-2024,Phoenix,Credit Card,B,Partner Referral,James Carter,96021,448,184449,8,Approved,4.1,4.5,220.45,No,8.21,656.94
+2024-12-05,Q4-2024,Houston,Personal Loan,C,Branch,Sarah Chen,219490,356,158659,14,Approved,3.4,5.0,465.71,No,8.74,1598.62
+2024-12-06,Q1-2023,Chicago,Credit Card,B,Mobile App,David Kim,411071,648,235113,3,Approved,3.1,3.9,81.29,Yes,22.06,7556.86
+2024-12-07,Q1-2024,Los Angeles,Personal Loan,A,Mobile App,James Carter,402319,361,108815,5,Approved,3.4,4.8,158.52,Yes,10.84,3634.28
+2024-12-08,Q3-2023,Phoenix,Business Loan,A,Mobile App,Sarah Chen,58781,524,87064,5,Approved,4.3,2.8,152.44,Yes,23.11,1132.02
+2024-12-09,Q3-2024,Los Angeles,Credit Card,A,Branch,Sarah Chen,115393,515,163513,17,Approved,3.9,2.7,513.19,No,20.9,2009.76
+2024-12-10,Q4-2024,Phoenix,Personal Loan,A,Online Portal,James Carter,84557,625,84733,4,Approved,4.8,3.7,118.91,Yes,16.24,1144.34
+2024-12-11,Q4-2023,Chicago,Auto Loan,A,Online Portal,David Kim,158300,830,31354,1,Approved,5.0,3.2,25.1,Yes,7.6,1002.57
+2024-12-12,Q1-2023,Los Angeles,Auto Loan,C,Branch,James Carter,49658,683,27925,15,Approved,3.4,3.9,430.65,No,9.34,386.5
+2024-12-13,Q2-2023,Chicago,Auto Loan,B,Online Portal,Sarah Chen,101937,428,108787,2,Approved,4.4,4.5,61.35,Yes,9.77,829.94
+2024-12-14,Q2-2023,Houston,Business Loan,A,Mobile App,Maria Lopez,159396,831,248116,4,Approved,3.5,3.6,137.4,Yes,5.33,707.98
+2024-12-15,Q3-2024,Phoenix,Credit Card,B,Branch,Maria Lopez,56654,521,48664,17,Approved,3.6,2.6,563.36,No,20.33,959.81
+2024-12-16,Q3-2023,Chicago,Mortgage,B,Branch,James Carter,477148,587,130947,14,Approved,3.1,3.5,449.25,No,9.84,3912.61
+2024-12-17,Q1-2023,New York,Business Loan,C,Branch,Sarah Chen,342973,339,207401,14,Approved,4.6,2.9,359.4,No,14.74,4212.85
+2024-12-18,Q1-2023,Houston,Business Loan,A,Online Portal,James Carter,368699,561,191286,4,Approved,3.4,2.8,119.07,Yes,17.17,5275.47
+2024-12-19,Q3-2023,New York,Credit Card,A,Online Portal,Robert Patel,418385,812,71715,5,Approved,4.2,4.3,171.89,Yes,18.23,6355.97
+2024-12-20,Q3-2024,Los Angeles,Credit Card,E,Mobile App,Maria Lopez,42325,768,176336,9,Under Review,3.6,3.0,249.36,No,16.49,581.62
+2024-12-21,Q1-2023,New York,Business Loan,D,Branch,Robert Patel,301938,666,148627,18,Declined,3.1,3.2,575.93,No,10.81,2719.96
+2024-12-22,Q3-2023,Houston,Auto Loan,B,Online Portal,James Carter,317255,468,83977,3,Approved,4.3,3.6,82.3,Yes,19.12,5054.93
+2024-12-23,Q4-2023,Los Angeles,Business Loan,C,Online Portal,Robert Patel,151129,373,100730,4,Approved,4.9,3.7,105.21,Yes,9.01,1134.73
+2024-12-24,Q2-2023,Phoenix,Business Loan,B,Mobile App,Sarah Chen,149175,383,111934,3,Approved,4.3,3.9,91.31,Yes,7.99,993.26
+2024-12-25,Q2-2024,Los Angeles,Auto Loan,A,Online Portal,Robert Patel,434436,385,215154,3,Approved,4.8,3.2,101.1,Yes,6.42,2324.23
+2024-12-26,Q2-2024,Los Angeles,Mortgage,A,Branch,James Carter,15916,800,42620,14,Approved,4.3,3.7,393.49,No,6.47,85.81
+2024-12-27,Q2-2023,New York,Credit Card,A,Branch,David Kim,492202,485,184443,15,Approved,4.2,4.1,463.49,No,16.83,6903.13
+2024-12-28,Q1-2024,Phoenix,Business Loan,C,Online Portal,Robert Patel,276052,739,183490,2,Approved,4.3,2.8,61.09,Yes,20.67,4755.0
+2024-12-29,Q1-2023,New York,Credit Card,A,Mobile App,Sarah Chen,498058,714,153514,2,Approved,3.2,2.8,63.03,Yes,17.69,7342.21
+2024-12-30,Q2-2024,Los Angeles,Auto Loan,A,Branch,James Carter,276603,799,124962,15,Approved,4.3,3.9,487.84,No,17.65,4068.37
+2024-12-31,Q1-2023,Chicago,Personal Loan,A,Mobile App,Sarah Chen,33623,393,58353,5,Approved,4.1,4.3,141.35,Yes,23.11,647.52
+2025-01-01,Q3-2024,New York,Credit Card,B,Branch,Maria Lopez,129912,624,95264,13,Approved,4.4,4.7,368.08,No,10.13,1096.67
+2025-01-02,Q4-2024,Phoenix,Personal Loan,C,Branch,Robert Patel,122697,767,175416,15,Approved,3.4,3.9,467.49,No,13.12,1341.49
+2025-01-03,Q1-2023,Houston,Credit Card,A,Branch,Robert Patel,31608,526,130546,16,Approved,4.5,3.9,478.01,No,5.52,145.4
+2025-01-04,Q3-2024,Chicago,Auto Loan,A,Mobile App,Sarah Chen,253868,794,213808,6,Approved,4.3,3.9,160.94,No,3.52,744.68
+2025-01-05,Q1-2024,Chicago,Credit Card,B,Mobile App,David Kim,119221,792,146387,3,Approved,4.7,4.7,86.4,Yes,22.97,2282.09
+2025-01-06,Q4-2024,New York,Auto Loan,C,Branch,Robert Patel,487454,750,210906,15,Approved,4.8,2.9,465.2,No,8.76,3558.41
+2025-01-07,Q4-2024,Los Angeles,Personal Loan,C,Mobile App,Sarah Chen,249935,489,57364,5,Declined,3.7,4.9,149.74,Yes,22.64,4715.44
+2025-01-08,Q4-2024,Houston,Auto Loan,B,Mobile App,Robert Patel,204239,507,46953,5,Approved,3.4,5.0,158.62,Yes,4.19,713.13
+2025-01-09,Q1-2023,Los Angeles,Business Loan,E,Branch,Maria Lopez,115572,584,73097,22,Declined,4.4,4.0,615.43,No,18.1,1743.21
+2025-01-10,Q4-2023,New York,Auto Loan,A,Online Portal,Sarah Chen,304402,416,127626,4,Pending,4.8,4.5,107.57,Yes,18.05,4578.71
+2025-01-11,Q2-2024,Houston,Business Loan,C,Partner Referral,Maria Lopez,431475,825,234835,9,Declined,3.6,3.1,240.55,No,19.16,6889.22
+2025-01-12,Q3-2023,New York,Credit Card,D,Branch,Maria Lopez,86382,568,46260,19,Declined,3.5,4.1,535.01,No,4.47,321.77
+2025-01-13,Q1-2024,Chicago,Credit Card,B,Branch,Robert Patel,204617,691,212638,17,Approved,3.2,4.2,455.65,No,23.32,3976.39
+2025-01-14,Q4-2024,Chicago,Business Loan,A,Mobile App,James Carter,8162,688,193845,3,Approved,4.7,2.9,78.1,Yes,13.03,88.63
+2025-01-15,Q1-2023,Phoenix,Personal Loan,B,Online Portal,David Kim,134149,702,77037,3,Approved,3.6,3.5,104.28,Yes,13.78,1540.48
+2025-01-16,Q3-2024,Houston,Credit Card,A,Online Portal,James Carter,427810,826,146631,2,Approved,4.2,5.0,63.84,Yes,14.22,5069.55
+2025-01-17,Q4-2024,Phoenix,Credit Card,C,Branch,Maria Lopez,412012,418,52935,15,Approved,4.6,3.4,413.14,No,8.51,2921.85
+2025-01-18,Q1-2023,Chicago,Business Loan,C,Online Portal,James Carter,59704,679,209886,2,Approved,3.5,3.7,60.39,Yes,16.12,802.02
+2025-01-19,Q3-2023,Phoenix,Mortgage,D,Online Portal,Maria Lopez,53511,453,70628,8,Declined,4.0,3.4,235.19,No,9.47,422.29
+2025-01-20,Q1-2024,Chicago,Auto Loan,B,Branch,Sarah Chen,496903,821,222180,15,Approved,4.6,3.2,391.53,No,8.58,3552.86
+2025-01-21,Q3-2023,Chicago,Business Loan,B,Partner Referral,Robert Patel,496281,798,173836,6,Approved,4.1,3.2,199.37,No,18.71,7737.85
+2025-01-22,Q1-2023,Houston,Business Loan,A,Online Portal,Maria Lopez,248040,559,135405,4,Approved,4.7,4.1,138.71,Yes,5.33,1101.71
+2025-01-23,Q1-2024,Houston,Personal Loan,B,Online Portal,Robert Patel,213201,779,210455,2,Approved,3.3,2.5,50.51,Yes,9.07,1611.44
+2025-01-24,Q4-2024,New York,Business Loan,E,Online Portal,Sarah Chen,353385,790,151066,7,Under Review,3.8,3.6,242.31,No,10.94,3221.69
+2025-01-25,Q1-2023,Chicago,Mortgage,C,Online Portal,James Carter,452428,795,208216,2,Under Review,3.2,4.1,55.46,Yes,18.97,7152.13
+2025-01-26,Q1-2024,New York,Mortgage,D,Online Portal,Maria Lopez,112082,580,53009,7,Declined,3.1,3.4,231.6,No,12.36,1154.44
+2025-01-27,Q2-2023,Chicago,Credit Card,D,Branch,Maria Lopez,476396,426,147352,21,Under Review,3.5,3.9,603.85,No,19.26,7646.16
+2025-01-28,Q2-2024,Los Angeles,Credit Card,A,Mobile App,Robert Patel,403037,708,170585,2,Pending,3.1,3.0,63.38,Yes,19.52,6556.07
+2025-01-29,Q1-2024,Phoenix,Auto Loan,B,Online Portal,David Kim,134517,407,68649,1,Approved,4.8,2.7,26.85,Yes,22.2,2488.56
+2025-01-30,Q2-2024,Los Angeles,Auto Loan,E,Mobile App,Maria Lopez,130463,762,153031,9,Declined,4.3,3.0,253.2,No,22.38,2433.13
+2025-01-31,Q1-2024,Phoenix,Auto Loan,C,Mobile App,Sarah Chen,478459,731,43693,4,Approved,3.0,2.9,112.88,Yes,6.44,2567.73
+2025-02-01,Q1-2024,Los Angeles,Auto Loan,C,Online Portal,Sarah Chen,235133,701,132890,3,Under Review,4.4,3.1,102.61,Yes,19.09,3740.57
+2025-02-02,Q4-2023,Houston,Mortgage,A,Online Portal,Sarah Chen,91243,774,234511,2,Approved,4.0,2.6,64.29,Yes,11.0,836.39
+2025-02-03,Q2-2024,Phoenix,Mortgage,B,Mobile App,David Kim,450182,376,96325,3,Approved,4.4,3.4,101.01,Yes,11.43,4287.98
+2025-02-04,Q3-2023,Phoenix,Credit Card,A,Online Portal,Robert Patel,106370,442,178496,2,Approved,4.3,4.5,69.96,Yes,11.89,1053.95
+2025-02-05,Q2-2024,Chicago,Business Loan,B,Online Portal,James Carter,402686,499,235434,3,Approved,4.5,5.0,103.7,Yes,12.75,4278.54
+2025-02-06,Q2-2023,Phoenix,Auto Loan,A,Online Portal,David Kim,302463,344,47193,4,Approved,4.3,4.2,138.76,Yes,21.73,5477.1
+2025-02-07,Q3-2024,Houston,Auto Loan,B,Online Portal,Maria Lopez,309478,555,54995,4,Approved,3.5,3.4,104.46,Yes,22.62,5833.66
+2025-02-08,Q4-2023,Chicago,Auto Loan,B,Branch,David Kim,182436,543,106383,14,Approved,4.2,3.0,478.56,No,10.2,1550.71
+2025-02-09,Q2-2024,Phoenix,Credit Card,A,Partner Referral,Maria Lopez,94544,770,225897,7,Approved,3.6,3.6,199.11,No,20.23,1593.85
+2025-02-10,Q4-2024,Phoenix,Business Loan,B,Branch,Sarah Chen,346343,787,131551,15,Approved,3.0,3.7,477.7,No,12.1,3492.29
+2025-02-11,Q1-2024,Chicago,Mortgage,B,Online Portal,Sarah Chen,253040,825,120878,5,Approved,4.9,4.4,165.38,Yes,12.26,2585.23
+2025-02-12,Q3-2024,Houston,Personal Loan,A,Branch,James Carter,327843,491,119964,14,Approved,3.2,4.4,460.8,No,11.09,3029.82
+2025-02-13,Q4-2023,Los Angeles,Auto Loan,B,Online Portal,David Kim,275754,677,134421,4,Approved,4.0,2.7,135.21,Yes,11.01,2530.04
+2025-02-14,Q1-2024,Houston,Auto Loan,B,Online Portal,Maria Lopez,172554,550,66960,2,Approved,3.6,3.3,51.32,Yes,8.41,1209.32
+2025-02-15,Q4-2024,Chicago,Mortgage,C,Online Portal,David Kim,113527,720,223948,5,Under Review,4.6,3.0,172.72,Yes,13.41,1268.66
+2025-02-16,Q1-2023,Phoenix,Auto Loan,A,Mobile App,Maria Lopez,114473,606,133931,4,Approved,4.4,4.2,125.89,Yes,13.33,1271.6
+2025-02-17,Q1-2024,Los Angeles,Business Loan,A,Mobile App,Maria Lopez,255038,487,138108,4,Approved,4.2,3.4,125.39,Yes,6.0,1275.19
+2025-02-18,Q1-2023,New York,Business Loan,A,Online Portal,James Carter,327793,523,76776,3,Approved,4.8,4.0,90.29,Yes,4.35,1188.25
+2025-02-19,Q2-2023,Houston,Credit Card,B,Online Portal,James Carter,248430,622,216272,3,Approved,4.2,4.1,90.29,Yes,23.55,4875.44
+2025-02-20,Q4-2023,Los Angeles,Mortgage,A,Online Portal,David Kim,340709,616,124365,4,Approved,3.2,3.9,112.34,Yes,3.86,1095.95
+2025-02-21,Q2-2024,Phoenix,Mortgage,B,Branch,Robert Patel,491120,533,230786,16,Approved,4.6,3.4,509.01,No,6.48,2652.05
+2025-02-22,Q4-2024,Chicago,Mortgage,C,Online Portal,Sarah Chen,85715,696,209355,5,Approved,4.8,3.0,135.86,Yes,12.9,921.44
+2025-02-23,Q2-2024,Los Angeles,Personal Loan,A,Mobile App,David Kim,343538,523,129570,5,Approved,3.1,3.7,127.46,Yes,16.55,4737.96
+2025-02-24,Q3-2024,Los Angeles,Auto Loan,D,Branch,Maria Lopez,56751,731,37663,18,Approved,3.8,2.8,618.91,No,18.44,872.07
+2025-02-25,Q3-2023,New York,Business Loan,C,Mobile App,David Kim,212901,751,88321,6,Approved,3.4,4.2,164.31,No,19.46,3452.54
+2025-02-26,Q3-2023,New York,Personal Loan,B,Mobile App,David Kim,158169,451,237795,5,Approved,5.0,3.2,166.34,Yes,5.69,749.98
+2025-02-27,Q3-2024,Phoenix,Credit Card,C,Mobile App,Robert Patel,458969,701,161246,6,Approved,3.2,3.3,171.11,No,10.82,4138.37
+2025-02-28,Q4-2023,New York,Credit Card,B,Branch,Maria Lopez,397560,339,130818,15,Approved,4.7,4.9,457.34,No,9.85,3263.3
+2025-03-01,Q2-2023,Chicago,Personal Loan,B,Online Portal,David Kim,473779,778,57937,3,Approved,3.7,3.1,96.62,Yes,18.64,7359.37
+2025-03-02,Q1-2024,Chicago,Business Loan,B,Partner Referral,Robert Patel,133204,520,83799,7,Pending,4.2,3.6,230.36,No,6.91,767.03
+2025-03-03,Q2-2023,Los Angeles,Auto Loan,B,Online Portal,James Carter,469669,528,219144,4,Approved,3.9,4.6,125.99,Yes,11.02,4313.13
+2025-03-04,Q1-2024,Chicago,Personal Loan,A,Mobile App,Maria Lopez,153116,631,154678,4,Approved,4.7,4.6,119.66,Yes,19.6,2500.89
+2025-03-05,Q2-2023,Los Angeles,Mortgage,B,Partner Referral,David Kim,383647,499,159741,5,Approved,4.9,3.3,132.59,Yes,4.4,1406.71
+2025-03-06,Q4-2024,New York,Credit Card,A,Online Portal,Sarah Chen,280741,506,150069,2,Pending,4.3,2.5,61.36,Yes,5.52,1291.41
+2025-03-07,Q2-2024,Los Angeles,Auto Loan,B,Online Portal,Maria Lopez,108973,629,232263,4,Approved,4.5,3.2,100.14,Yes,16.89,1533.79
+2025-03-08,Q4-2024,Chicago,Credit Card,C,Branch,Robert Patel,169456,551,146837,15,Approved,3.9,4.6,523.09,No,7.78,1098.64
+2025-03-09,Q2-2024,Chicago,Personal Loan,A,Online Portal,Maria Lopez,200733,838,151238,2,Approved,3.1,4.6,61.19,Yes,9.4,1572.41
+2025-03-10,Q2-2023,Chicago,Mortgage,A,Branch,Sarah Chen,95769,663,54014,14,Approved,4.0,4.1,470.86,No,20.11,1604.93
+2025-03-11,Q1-2024,Chicago,Business Loan,B,Online Portal,James Carter,147618,651,27444,4,Approved,4.7,3.3,104.36,Yes,12.06,1483.56
+2025-03-12,Q1-2023,Chicago,Mortgage,C,Online Portal,Sarah Chen,244371,307,27823,3,Approved,4.7,3.5,87.24,Yes,12.95,2637.17
+2025-03-13,Q4-2024,Los Angeles,Business Loan,E,Branch,Maria Lopez,193107,792,84084,23,Under Review,3.6,3.0,612.76,No,8.03,1292.21
+2025-03-14,Q4-2023,Chicago,Mortgage,B,Mobile App,Maria Lopez,420440,749,64262,3,Approved,4.7,4.0,88.97,Yes,13.08,4582.8
+2025-03-15,Q2-2023,Los Angeles,Mortgage,D,Partner Referral,Robert Patel,420930,733,94221,13,Under Review,4.2,3.2,393.08,No,14.51,5089.75
+2025-03-16,Q1-2024,Phoenix,Mortgage,A,Branch,David Kim,187788,747,217208,13,Approved,3.6,3.5,399.35,No,18.4,2879.42
+2025-03-17,Q3-2023,Houston,Credit Card,A,Online Portal,Sarah Chen,117695,512,44470,2,Pending,3.3,3.1,61.56,Yes,13.11,1285.82
+2025-03-18,Q4-2023,Phoenix,Auto Loan,C,Partner Referral,Maria Lopez,456030,847,56887,6,Declined,4.1,2.9,155.05,No,3.81,1447.9
+2025-03-19,Q4-2023,Phoenix,Credit Card,B,Online Portal,James Carter,382981,512,186952,4,Approved,3.2,4.3,100.04,Yes,6.64,2119.16
+2025-03-20,Q2-2024,New York,Mortgage,C,Online Portal,Maria Lopez,429354,305,78332,2,Approved,4.5,4.2,50.04,Yes,15.93,5699.67
+2025-03-21,Q4-2023,New York,Business Loan,A,Mobile App,Maria Lopez,40887,529,220196,5,Approved,4.0,2.9,163.64,Yes,23.38,796.62
+2025-03-22,Q1-2023,New York,Personal Loan,B,Online Portal,David Kim,478381,561,107268,2,Pending,4.9,3.0,58.3,Yes,22.12,8818.16
+2025-03-23,Q3-2024,New York,Mortgage,B,Mobile App,Sarah Chen,447540,816,227009,4,Approved,4.5,4.8,127.9,Yes,4.18,1558.93
+2025-03-24,Q2-2024,Chicago,Credit Card,D,Mobile App,James Carter,8927,711,169423,12,Declined,4.3,4.1,344.22,No,18.9,140.6
+2025-03-25,Q3-2023,Chicago,Credit Card,A,Online Portal,Robert Patel,171069,735,228527,3,Pending,4.5,4.1,79.89,Yes,9.29,1324.36
+2025-03-26,Q4-2023,Houston,Credit Card,B,Branch,David Kim,483761,514,161767,13,Approved,3.5,3.3,375.15,No,15.95,6429.99
+2025-03-27,Q4-2024,Phoenix,Business Loan,B,Branch,David Kim,154895,657,66314,15,Approved,4.4,4.8,440.14,No,15.54,2005.89
+2025-03-28,Q1-2023,Phoenix,Auto Loan,B,Online Portal,Robert Patel,429564,670,41275,4,Approved,3.7,2.6,109.38,Yes,20.31,7270.37
+2025-03-29,Q3-2024,Houston,Credit Card,B,Branch,Sarah Chen,198055,369,245174,14,Approved,3.4,2.8,388.75,No,11.51,1899.68
+2025-03-30,Q2-2024,Los Angeles,Personal Loan,B,Online Portal,James Carter,319673,760,123437,4,Approved,4.8,4.5,102.64,Yes,19.48,5189.36
+2025-03-31,Q2-2024,Phoenix,Auto Loan,B,Mobile App,James Carter,141443,420,90625,4,Approved,4.8,4.4,130.15,Yes,23.37,2754.6
+2025-04-01,Q1-2024,Chicago,Business Loan,E,Mobile App,David Kim,255927,781,211161,10,Approved,4.6,2.5,254.56,No,22.12,4717.59
+2025-04-02,Q4-2023,Houston,Auto Loan,A,Branch,Sarah Chen,247517,303,25622,15,Approved,4.7,4.3,442.67,No,6.02,1241.71
+2025-04-03,Q2-2023,Chicago,Personal Loan,A,Branch,Robert Patel,481126,499,79592,14,Approved,4.3,4.3,450.48,No,19.49,7814.29
+2025-04-04,Q4-2024,New York,Personal Loan,C,Partner Referral,Maria Lopez,303698,498,135909,7,Approved,4.1,3.8,233.1,No,15.25,3859.5
+2025-04-05,Q1-2023,Los Angeles,Mortgage,A,Partner Referral,Robert Patel,333277,350,215961,7,Pending,4.8,2.9,196.71,No,9.47,2630.11
+2025-04-06,Q4-2023,Chicago,Mortgage,A,Mobile App,Robert Patel,410588,588,238396,5,Approved,4.1,4.8,144.66,Yes,12.6,4311.17
+2025-04-07,Q4-2023,Houston,Auto Loan,D,Branch,Robert Patel,210611,619,26688,20,Declined,4.3,4.3,502.2,No,21.84,3833.12
+2025-04-08,Q1-2024,Los Angeles,Auto Loan,C,Mobile App,Sarah Chen,137463,834,50447,4,Declined,3.7,3.3,126.44,Yes,17.56,2011.54
+2025-04-09,Q1-2024,Houston,Credit Card,A,Online Portal,James Carter,342919,598,207201,2,Approved,3.1,3.7,61.94,Yes,9.85,2814.79
+2025-04-10,Q3-2024,Los Angeles,Personal Loan,B,Online Portal,Robert Patel,340885,589,186367,4,Approved,4.2,2.9,104.67,Yes,12.01,3411.69
+2025-04-11,Q1-2024,New York,Personal Loan,B,Mobile App,James Carter,439415,462,202287,4,Approved,3.6,3.4,137.88,Yes,20.11,7363.86
+2025-04-12,Q3-2023,Houston,Personal Loan,A,Branch,Maria Lopez,309018,305,243126,13,Approved,4.9,3.6,417.65,No,5.17,1331.35
+2025-04-13,Q3-2023,Chicago,Business Loan,A,Online Portal,David Kim,212538,520,34379,3,Approved,4.1,4.0,75.09,Yes,7.15,1266.37
+2025-04-14,Q3-2023,Los Angeles,Mortgage,A,Online Portal,David Kim,238954,785,61100,2,Approved,4.4,4.3,55.75,Yes,17.43,3470.81
+2025-04-15,Q2-2023,New York,Personal Loan,A,Online Portal,James Carter,57096,315,91787,4,Approved,4.5,4.8,137.87,Yes,16.13,767.47
+2025-04-16,Q3-2023,Los Angeles,Mortgage,C,Online Portal,David Kim,150829,389,198562,4,Declined,3.7,3.6,119.88,Yes,19.91,2502.5
+2025-04-17,Q3-2023,Phoenix,Auto Loan,B,Online Portal,Robert Patel,476955,676,199203,1,Approved,3.2,4.1,32.66,Yes,18.96,7535.89
+2025-04-18,Q2-2023,New York,Mortgage,B,Mobile App,James Carter,406665,714,170111,3,Approved,4.8,2.8,80.02,Yes,19.87,6733.69
+2025-04-19,Q4-2023,Chicago,Mortgage,E,Branch,Sarah Chen,89979,499,88333,17,Declined,5.0,3.8,429.72,No,19.23,1441.91
+2025-04-20,Q2-2023,Chicago,Personal Loan,C,Mobile App,James Carter,491667,312,66486,6,Approved,3.7,4.2,205.38,No,6.36,2605.84
+2025-04-21,Q3-2023,Houston,Mortgage,A,Branch,James Carter,142657,839,173852,15,Approved,3.2,3.5,440.33,No,23.63,2809.15
+2025-04-22,Q3-2024,Houston,Business Loan,C,Online Portal,Sarah Chen,196482,362,237109,3,Approved,4.6,4.5,90.69,Yes,14.92,2442.93
+2025-04-23,Q1-2023,Phoenix,Mortgage,B,Branch,Maria Lopez,384180,426,163773,15,Pending,4.6,3.1,437.13,No,10.18,3259.13
+2025-04-24,Q4-2024,Houston,Credit Card,E,Online Portal,Maria Lopez,207853,406,35450,6,Declined,3.5,3.3,151.92,No,21.87,3788.12
+2025-04-25,Q4-2024,Phoenix,Credit Card,A,Online Portal,James Carter,236006,356,136235,5,Approved,4.7,2.9,152.13,Yes,7.04,1384.57
+2025-04-26,Q2-2023,New York,Credit Card,A,Partner Referral,James Carter,281388,664,245380,8,Approved,3.4,4.0,222.12,No,13.94,3268.79
+2025-04-27,Q2-2023,Chicago,Mortgage,A,Online Portal,Sarah Chen,192042,690,166083,4,Approved,3.8,2.6,109.45,Yes,3.55,568.12
+2025-04-28,Q2-2023,Chicago,Mortgage,A,Online Portal,Sarah Chen,119496,388,144264,2,Approved,4.8,3.7,50.03,Yes,14.66,1459.84
+2025-04-29,Q3-2024,New York,Credit Card,C,Branch,Maria Lopez,484919,618,59295,16,Declined,3.6,4.1,461.07,No,18.86,7621.31
+2025-04-30,Q2-2023,Phoenix,Business Loan,B,Branch,Sarah Chen,285699,656,211178,17,Approved,3.7,2.7,499.87,No,14.14,3366.49
+2025-05-01,Q3-2023,Houston,Auto Loan,D,Online Portal,Maria Lopez,134463,452,108364,8,Declined,4.5,3.4,241.83,No,8.07,904.26
+2025-05-02,Q1-2023,Chicago,Business Loan,B,Branch,David Kim,92388,326,214419,15,Approved,4.2,4.6,520.81,No,22.16,1706.1
+2025-05-03,Q2-2023,New York,Mortgage,A,Mobile App,James Carter,456318,356,136264,3,Approved,5.0,2.7,92.18,Yes,17.05,6483.52
+2025-05-04,Q2-2023,Phoenix,Mortgage,C,Mobile App,David Kim,80170,328,154180,4,Declined,3.1,4.9,106.98,Yes,20.63,1378.26
+2025-05-05,Q3-2024,New York,Business Loan,E,Branch,James Carter,218422,696,25528,21,Declined,3.4,4.6,672.37,No,13.14,2391.72
+2025-05-06,Q1-2024,Chicago,Credit Card,C,Online Portal,Sarah Chen,268397,412,245853,5,Under Review,3.5,4.5,137.31,Yes,11.05,2471.49
+2025-05-07,Q4-2023,Chicago,Personal Loan,D,Online Portal,David Kim,249846,377,98180,8,Declined,4.7,3.5,214.08,No,16.41,3416.64
+2025-05-08,Q2-2023,Chicago,Business Loan,B,Mobile App,James Carter,202444,398,85552,3,Approved,4.8,2.9,99.86,Yes,7.79,1314.2
+2025-05-09,Q2-2024,Los Angeles,Business Loan,C,Partner Referral,Robert Patel,132776,360,89495,6,Approved,3.2,3.0,204.55,No,16.71,1848.91
+2025-05-10,Q1-2024,Los Angeles,Mortgage,B,Branch,David Kim,389071,472,74914,17,Approved,3.0,5.0,521.23,No,17.53,5683.68
+2025-05-11,Q4-2024,Los Angeles,Credit Card,A,Branch,James Carter,355896,669,89618,13,Approved,3.5,3.7,413.69,No,5.82,1726.1
+2025-05-12,Q3-2024,Houston,Business Loan,A,Online Portal,Maria Lopez,290951,541,116576,4,Approved,4.5,3.0,131.11,Yes,12.28,2977.4
+2025-05-13,Q1-2024,Chicago,Credit Card,D,Mobile App,Sarah Chen,478918,809,171527,7,Declined,3.9,3.2,204.8,No,17.58,7016.15
+2025-05-14,Q3-2024,Phoenix,Mortgage,B,Partner Referral,Robert Patel,137918,805,111706,5,Approved,4.2,3.2,147.82,Yes,8.89,1021.74
+2025-05-15,Q4-2024,New York,Mortgage,E,Online Portal,Robert Patel,133956,659,33041,11,Declined,3.6,4.0,287.4,No,9.19,1025.88
+2025-05-16,Q1-2023,Phoenix,Business Loan,C,Online Portal,James Carter,451614,405,211018,3,Approved,3.7,3.2,91.16,Yes,5.55,2088.71
+2025-05-17,Q3-2023,Chicago,Business Loan,A,Online Portal,Maria Lopez,293115,400,145578,5,Pending,3.7,3.3,145.47,Yes,5.45,1331.23
+2025-05-18,Q1-2024,Phoenix,Personal Loan,B,Mobile App,Maria Lopez,16304,557,86211,3,Approved,3.4,2.9,93.5,Yes,13.14,178.53
+2025-05-19,Q1-2024,Phoenix,Mortgage,A,Mobile App,Robert Patel,490492,714,180310,5,Pending,4.8,4.4,126.46,Yes,17.24,7046.74
+2025-05-20,Q2-2023,Houston,Personal Loan,D,Online Portal,Maria Lopez,233135,514,212056,9,Under Review,3.9,3.1,279.94,No,20.84,4048.78
+2025-05-21,Q3-2023,Chicago,Credit Card,A,Online Portal,James Carter,420061,597,226749,3,Approved,3.7,3.2,90.4,Yes,15.73,5506.3
+2025-05-22,Q2-2023,Phoenix,Business Loan,D,Mobile App,James Carter,210960,624,27333,10,Declined,4.0,4.3,305.9,No,14.31,2515.7
+2025-05-23,Q3-2024,Phoenix,Business Loan,C,Branch,Robert Patel,385127,477,223319,16,Approved,4.7,2.5,463.84,No,15.72,5045.16
+2025-05-24,Q4-2024,Phoenix,Mortgage,C,Online Portal,James Carter,115545,624,99665,4,Approved,5.0,3.4,112.43,Yes,19.37,1865.09
+2025-05-25,Q2-2023,Los Angeles,Personal Loan,D,Online Portal,Robert Patel,188850,653,210620,12,Declined,4.3,4.9,358.94,No,3.75,590.16
+2025-05-26,Q4-2023,Houston,Auto Loan,B,Branch,Maria Lopez,415030,717,25220,15,Approved,3.7,3.1,407.33,No,19.31,6678.52
+2025-05-27,Q4-2024,Los Angeles,Mortgage,C,Mobile App,James Carter,98860,494,185825,5,Approved,3.3,4.8,139.64,Yes,7.92,652.48
+2025-05-28,Q2-2023,Los Angeles,Auto Loan,D,Online Portal,Maria Lopez,87825,432,48784,6,Approved,3.1,3.3,179.91,No,4.44,324.95
+2025-05-29,Q1-2024,Los Angeles,Mortgage,C,Branch,Maria Lopez,97547,717,246783,16,Approved,3.8,3.1,468.06,No,13.28,1079.52
+2025-05-30,Q2-2024,New York,Business Loan,E,Online Portal,Robert Patel,425607,373,86703,12,Under Review,3.1,3.1,308.44,No,22.58,8008.51
+2025-05-31,Q1-2024,Houston,Personal Loan,B,Online Portal,David Kim,417441,551,35923,2,Approved,5.0,4.2,51.24,Yes,11.89,4136.14
+2025-06-01,Q1-2023,Houston,Personal Loan,A,Partner Referral,James Carter,252821,398,153829,8,Approved,4.6,2.7,259.35,No,20.53,4325.35
+2025-06-02,Q3-2023,New York,Business Loan,A,Online Portal,Sarah Chen,178270,398,81333,4,Approved,4.7,4.5,117.29,Yes,11.96,1776.76
+2025-06-03,Q3-2024,Houston,Business Loan,C,Online Portal,James Carter,226088,637,80570,5,Approved,3.1,2.8,144.49,Yes,5.01,943.92
+2025-06-04,Q3-2023,Phoenix,Business Loan,D,Branch,Sarah Chen,88087,649,166108,23,Under Review,3.5,4.9,711.9,No,8.88,651.84
+2025-06-05,Q3-2024,Houston,Business Loan,C,Online Portal,James Carter,63511,402,166042,2,Declined,3.8,3.5,68.39,Yes,5.85,309.62
+2025-06-06,Q1-2023,Chicago,Business Loan,C,Online Portal,David Kim,336765,653,192727,4,Declined,4.4,4.2,120.88,Yes,14.66,4114.15
+2025-06-07,Q2-2024,Phoenix,Credit Card,A,Online Portal,Sarah Chen,387168,804,208139,1,Approved,4.0,3.0,25.92,Yes,20.48,6607.67
+2025-06-08,Q4-2024,Houston,Credit Card,B,Branch,James Carter,489655,706,71815,14,Pending,3.8,4.6,449.09,No,17.63,7193.85
+2025-06-09,Q3-2023,Los Angeles,Business Loan,B,Mobile App,David Kim,368386,525,68209,5,Approved,4.4,3.7,125.49,Yes,8.35,2563.35
+2025-06-10,Q3-2024,Houston,Business Loan,B,Partner Referral,Robert Patel,398102,562,120156,7,Approved,4.8,2.8,205.74,No,11.44,3795.24
+2025-06-11,Q1-2023,Chicago,Personal Loan,B,Online Portal,Robert Patel,183774,346,194428,3,Approved,3.4,4.3,90.02,Yes,17.11,2620.31
+2025-06-12,Q2-2023,Phoenix,Mortgage,B,Branch,Robert Patel,99395,317,78158,16,Approved,4.4,2.8,535.45,No,6.3,521.82
+2025-06-13,Q3-2024,Chicago,Business Loan,C,Online Portal,Robert Patel,219379,829,235856,4,Declined,3.1,4.5,107.18,Yes,9.37,1712.98
+2025-06-14,Q4-2024,Phoenix,Credit Card,B,Mobile App,David Kim,63644,658,166411,3,Approved,4.9,3.4,85.09,Yes,11.32,600.38
+2025-06-15,Q2-2023,Los Angeles,Mortgage,A,Partner Referral,James Carter,40483,582,156400,5,Approved,4.5,3.0,128.48,Yes,5.26,177.45
+2025-06-16,Q4-2024,Phoenix,Business Loan,A,Partner Referral,David Kim,368522,405,93319,8,Approved,4.5,4.2,226.67,No,7.24,2223.42
+2025-06-17,Q3-2024,Chicago,Business Loan,A,Mobile App,Maria Lopez,322135,412,214657,6,Approved,3.5,3.5,200.81,No,23.68,6356.8
+2025-06-18,Q4-2024,New York,Personal Loan,C,Online Portal,Maria Lopez,460660,811,53480,2,Declined,4.7,4.3,55.28,Yes,17.37,6668.05
+2025-06-19,Q2-2023,New York,Credit Card,B,Branch,James Carter,158670,440,249802,16,Pending,4.8,4.3,533.94,No,5.36,708.73
+2025-06-20,Q4-2023,Chicago,Personal Loan,D,Online Portal,Maria Lopez,262223,483,118796,5,Declined,3.6,4.5,138.44,Yes,4.42,965.85
+2025-06-21,Q2-2023,Los Angeles,Business Loan,B,Online Portal,Maria Lopez,183582,480,189589,1,Approved,3.3,2.5,28.3,Yes,5.33,815.41
+2025-06-22,Q3-2023,Chicago,Credit Card,C,Online Portal,David Kim,26821,610,70358,2,Approved,4.5,3.1,51.45,Yes,10.25,229.1
+2025-06-23,Q1-2023,Los Angeles,Business Loan,C,Mobile App,Maria Lopez,154888,547,56384,4,Declined,3.3,4.4,105.07,Yes,23.33,3011.28
+2025-06-24,Q4-2024,Chicago,Auto Loan,B,Branch,David Kim,495412,563,77813,16,Approved,3.6,3.6,470.13,No,17.79,7344.48
+2025-06-25,Q4-2024,Los Angeles,Business Loan,A,Online Portal,James Carter,115877,476,110459,2,Approved,3.6,2.6,53.18,Yes,22.53,2175.59
+2025-06-26,Q4-2023,Chicago,Personal Loan,D,Partner Referral,Robert Patel,498824,311,184054,13,Declined,3.0,3.2,347.65,No,13.51,5615.93
+2025-06-27,Q4-2023,Los Angeles,Business Loan,B,Mobile App,David Kim,355423,603,207653,4,Approved,4.6,4.5,106.15,Yes,22.23,6584.21
+2025-06-28,Q4-2024,Los Angeles,Mortgage,C,Mobile App,Maria Lopez,295947,703,220752,4,Declined,3.2,4.4,119.95,Yes,17.76,4380.02
+2025-06-29,Q3-2023,Los Angeles,Personal Loan,A,Mobile App,Sarah Chen,429991,348,218363,3,Approved,3.2,4.2,80.56,Yes,3.63,1300.72
+2025-06-30,Q4-2024,New York,Auto Loan,A,Branch,Maria Lopez,492635,339,236953,16,Approved,4.6,2.6,498.05,No,21.46,8809.96
+2025-07-01,Q2-2023,Chicago,Mortgage,C,Online Portal,Robert Patel,492190,836,72369,3,Under Review,3.2,3.1,88.4,Yes,8.02,3289.47
+2025-07-02,Q3-2023,Phoenix,Business Loan,D,Partner Referral,Sarah Chen,294526,577,114777,15,Declined,4.4,3.5,427.95,No,10.66,2616.37
+2025-07-03,Q2-2024,Chicago,Auto Loan,B,Branch,Robert Patel,413606,725,227108,17,Approved,3.9,2.7,500.33,No,3.71,1278.73
+2025-07-04,Q3-2023,Phoenix,Auto Loan,A,Branch,Maria Lopez,192859,368,82338,17,Pending,4.3,4.7,510.11,No,18.49,2971.64
+2025-07-05,Q2-2024,Chicago,Business Loan,C,Partner Referral,David Kim,470806,430,224680,7,Approved,3.4,3.5,219.74,No,8.45,3315.26
+2025-07-06,Q1-2023,New York,Mortgage,B,Mobile App,Robert Patel,281809,777,54203,4,Approved,3.1,4.3,109.94,Yes,4.68,1099.06
+2025-07-07,Q1-2023,Phoenix,Auto Loan,D,Online Portal,Sarah Chen,214477,375,210454,9,Under Review,4.3,2.9,312.93,No,22.05,3941.01
+2025-07-08,Q2-2024,Los Angeles,Mortgage,C,Mobile App,David Kim,169099,497,134712,5,Declined,3.6,2.5,125.17,Yes,12.93,1822.04
+2025-07-09,Q1-2024,Chicago,Business Loan,B,Branch,James Carter,233406,413,202050,15,Approved,4.8,4.5,495.98,No,20.19,3927.06
+2025-07-10,Q2-2023,Los Angeles,Mortgage,B,Mobile App,Sarah Chen,491215,657,54509,5,Approved,4.8,2.7,125.04,Yes,14.55,5955.98
+2025-07-11,Q3-2023,Chicago,Mortgage,C,Mobile App,Robert Patel,314348,525,36060,4,Approved,4.8,3.1,128.87,Yes,9.61,2517.4
+2025-07-12,Q1-2023,New York,Personal Loan,D,Online Portal,Robert Patel,448325,330,87592,9,Declined,3.1,3.7,300.49,No,20.64,7711.19
+2025-07-13,Q2-2023,New York,Business Loan,B,Branch,Robert Patel,464975,823,136158,14,Approved,4.6,2.6,422.25,No,17.64,6835.13
+2025-07-14,Q4-2024,Houston,Business Loan,B,Branch,Maria Lopez,367029,450,182234,15,Approved,4.0,4.4,494.87,No,15.96,4881.49
+2025-07-15,Q2-2024,Chicago,Business Loan,D,Online Portal,David Kim,82749,660,26936,8,Under Review,3.3,4.0,209.71,No,10.58,729.57
+2025-07-16,Q4-2023,Phoenix,Credit Card,A,Online Portal,James Carter,296458,423,155426,2,Approved,3.2,4.3,66.61,Yes,7.76,1917.1
+2025-07-17,Q2-2024,Houston,Auto Loan,D,Mobile App,Robert Patel,323459,598,54010,9,Under Review,4.3,4.1,285.29,No,8.04,2167.18
+2025-07-18,Q3-2023,Chicago,Auto Loan,C,Partner Referral,James Carter,327794,442,157682,8,Approved,3.8,2.6,255.91,No,4.48,1223.76
+2025-07-19,Q4-2024,Chicago,Personal Loan,C,Online Portal,James Carter,416218,789,41136,5,Declined,4.9,4.2,170.85,Yes,7.0,2427.94
+2025-07-20,Q1-2024,Chicago,Mortgage,C,Online Portal,Robert Patel,327369,809,158436,2,Approved,3.3,3.9,54.23,Yes,17.97,4902.35
+2025-07-21,Q2-2023,Houston,Mortgage,A,Online Portal,James Carter,180367,741,203239,2,Pending,3.0,3.0,50.56,Yes,13.9,2089.25
+2025-07-22,Q3-2024,Phoenix,Auto Loan,B,Partner Referral,James Carter,289231,353,219026,5,Approved,4.7,4.1,132.66,Yes,10.99,2648.87
+2025-07-23,Q1-2023,Los Angeles,Mortgage,C,Branch,Maria Lopez,490352,422,155884,14,Approved,4.9,4.7,352.66,No,5.59,2284.22
+2025-07-24,Q2-2024,Chicago,Auto Loan,B,Online Portal,James Carter,7166,446,38613,4,Approved,3.1,3.5,137.86,Yes,11.84,70.7
+2025-07-25,Q3-2024,Los Angeles,Mortgage,B,Online Portal,Maria Lopez,404651,444,225013,3,Pending,3.3,2.8,92.12,Yes,6.38,2151.39
+2025-07-26,Q1-2024,Phoenix,Personal Loan,A,Partner Referral,Maria Lopez,163929,556,60417,7,Approved,4.9,3.8,228.76,No,16.52,2256.76
+2025-07-27,Q4-2024,Los Angeles,Personal Loan,C,Mobile App,David Kim,295723,691,189882,5,Approved,3.2,3.3,153.12,Yes,16.93,4172.16
+2025-07-28,Q4-2024,Chicago,Credit Card,C,Online Portal,Maria Lopez,403502,501,223047,3,Approved,4.1,3.7,80.56,Yes,23.15,7784.23
+2025-07-29,Q2-2024,Houston,Mortgage,C,Branch,James Carter,160394,420,243722,16,Under Review,4.3,4.4,553.02,No,8.41,1124.09
+2025-07-30,Q1-2024,Phoenix,Credit Card,E,Online Portal,Maria Lopez,104032,411,134318,7,Declined,3.0,4.2,197.68,No,4.26,369.31
+2025-07-31,Q3-2024,Houston,Personal Loan,B,Partner Referral,Maria Lopez,445150,388,200989,6,Approved,4.0,4.4,165.04,No,10.69,3965.54
+2025-08-01,Q1-2024,Houston,Mortgage,C,Online Portal,David Kim,174629,570,62330,4,Approved,4.6,3.3,139.27,Yes,8.96,1303.9
+2025-08-02,Q2-2023,Phoenix,Personal Loan,B,Partner Referral,Maria Lopez,350353,539,70610,8,Approved,3.2,2.7,209.1,No,16.73,4884.5
+2025-08-03,Q2-2023,Houston,Personal Loan,B,Mobile App,Maria Lopez,158580,715,74626,5,Approved,3.3,4.1,141.02,Yes,3.66,483.67
+2025-08-04,Q4-2024,Houston,Mortgage,B,Online Portal,Maria Lopez,180242,543,82411,2,Approved,4.5,2.9,55.88,Yes,15.63,2347.65
+2025-08-05,Q2-2023,New York,Mortgage,D,Online Portal,Maria Lopez,263900,500,234316,6,Under Review,3.1,3.2,159.85,No,15.02,3303.15
+2025-08-06,Q2-2024,Los Angeles,Personal Loan,E,Online Portal,Sarah Chen,125751,355,203813,12,Approved,4.7,3.8,308.01,No,10.61,1111.85
+2025-08-07,Q1-2023,Chicago,Credit Card,B,Online Portal,Sarah Chen,169587,651,116406,3,Approved,3.0,3.1,88.41,Yes,11.24,1588.46
+2025-08-08,Q3-2023,Phoenix,Mortgage,C,Partner Referral,James Carter,231216,359,171461,8,Approved,3.2,4.2,248.4,No,17.56,3383.46
+2025-08-09,Q1-2023,Los Angeles,Business Loan,B,Mobile App,James Carter,10049,814,167620,4,Approved,4.5,2.6,102.09,Yes,21.62,181.05
+2025-08-10,Q3-2023,Houston,Business Loan,C,Partner Referral,Robert Patel,277940,531,99655,9,Under Review,3.1,4.4,290.82,No,15.95,3694.29
+2025-08-11,Q1-2024,Houston,Personal Loan,D,Online Portal,Robert Patel,8259,440,136381,9,Declined,4.9,4.3,295.8,No,17.96,123.61
+2025-08-12,Q1-2023,Los Angeles,Credit Card,B,Branch,Sarah Chen,18904,754,63113,14,Pending,4.6,3.7,370.95,No,19.01,299.47
+2025-08-13,Q1-2023,Chicago,Personal Loan,B,Branch,James Carter,419436,449,81868,16,Approved,3.0,4.3,551.1,No,18.33,6406.88
+2025-08-14,Q1-2023,New York,Personal Loan,A,Mobile App,Sarah Chen,118574,560,152756,2,Approved,3.8,3.8,61.65,Yes,4.39,433.78
+2025-08-15,Q3-2023,Houston,Business Loan,E,Branch,Maria Lopez,262311,515,116898,18,Under Review,3.6,4.1,512.72,No,14.13,3088.71
+2025-08-16,Q4-2023,Phoenix,Business Loan,D,Branch,Sarah Chen,311478,510,63106,20,Approved,3.4,3.9,681.96,No,10.54,2735.82
+2025-08-17,Q1-2023,New York,Auto Loan,E,Online Portal,David Kim,75285,805,228461,6,Approved,3.3,4.9,161.08,No,18.3,1148.1
+2025-08-18,Q3-2023,New York,Credit Card,E,Online Portal,Maria Lopez,394805,532,208717,9,Declined,3.7,2.6,243.59,No,18.18,5981.3
+2025-08-19,Q2-2024,New York,Auto Loan,B,Branch,David Kim,415505,827,135392,16,Pending,3.3,3.3,518.08,No,4.03,1395.4
+2025-08-20,Q4-2024,Phoenix,Auto Loan,C,Online Portal,Maria Lopez,485237,821,151490,4,Under Review,3.3,3.1,103.68,Yes,13.47,5446.79
+2025-08-21,Q2-2023,Los Angeles,Auto Loan,A,Online Portal,James Carter,273135,308,200215,2,Approved,3.8,3.3,65.35,Yes,21.64,4925.53
+2025-08-22,Q3-2023,Phoenix,Personal Loan,A,Online Portal,David Kim,107964,818,203862,1,Approved,3.2,4.3,26.09,Yes,12.57,1130.92
+2025-08-23,Q4-2024,Houston,Auto Loan,C,Mobile App,Sarah Chen,425796,635,225878,6,Under Review,3.8,4.4,205.62,No,13.17,4673.11
+2025-08-24,Q3-2023,New York,Credit Card,D,Online Portal,Sarah Chen,356449,442,43601,7,Approved,4.1,4.0,221.59,No,9.04,2685.25
+2025-08-25,Q4-2024,Los Angeles,Mortgage,C,Branch,Maria Lopez,26540,519,231180,15,Approved,4.3,3.6,478.51,No,13.57,300.12
+2025-08-26,Q2-2023,Chicago,Credit Card,A,Branch,Maria Lopez,299586,670,184756,14,Approved,3.9,4.2,487.18,No,10.94,2731.23
+2025-08-27,Q1-2024,Houston,Mortgage,C,Branch,David Kim,186069,802,143455,16,Approved,3.2,3.0,409.84,No,10.17,1576.93
+2025-08-28,Q1-2023,Chicago,Mortgage,B,Online Portal,Maria Lopez,345589,306,151440,2,Approved,4.2,3.4,62.45,Yes,8.9,2563.12
+2025-08-29,Q4-2023,Los Angeles,Mortgage,A,Online Portal,Sarah Chen,356066,355,156571,5,Approved,4.9,2.9,163.16,Yes,12.56,3726.82
+2025-08-30,Q4-2023,Phoenix,Personal Loan,B,Online Portal,Maria Lopez,257443,370,102135,2,Approved,4.1,2.9,66.75,Yes,21.61,4636.12
+2025-08-31,Q4-2024,Phoenix,Auto Loan,B,Branch,Robert Patel,168284,491,106375,15,Approved,3.2,3.1,473.79,No,17.98,2521.46
+2025-09-01,Q2-2023,New York,Business Loan,B,Branch,Maria Lopez,215557,375,135128,15,Approved,4.2,2.8,484.76,No,20.22,3632.14
+2025-09-02,Q3-2023,New York,Business Loan,A,Branch,Maria Lopez,214895,404,233083,14,Approved,3.7,3.1,437.85,No,10.22,1830.19
+2025-09-03,Q4-2023,Chicago,Credit Card,A,Partner Referral,Robert Patel,47988,491,89423,6,Approved,3.8,4.7,150.13,No,17.76,710.22
+2025-09-04,Q4-2023,New York,Credit Card,A,Branch,Maria Lopez,341511,789,87231,15,Approved,3.5,2.7,524.83,No,13.44,3824.92
+2025-09-05,Q3-2024,Phoenix,Credit Card,A,Online Portal,Robert Patel,306075,453,189472,3,Approved,4.2,3.6,77.64,Yes,22.1,5636.88
+2025-09-06,Q1-2023,Houston,Business Loan,A,Partner Referral,David Kim,50774,539,127934,6,Approved,4.9,4.5,173.2,No,17.13,724.8
+2025-09-07,Q3-2023,Los Angeles,Mortgage,B,Branch,Sarah Chen,124213,545,237767,14,Approved,3.3,4.3,393.98,No,22.36,2314.5
+2025-09-08,Q3-2023,New York,Mortgage,A,Mobile App,Maria Lopez,105081,458,198405,3,Approved,3.6,3.8,94.87,Yes,15.43,1351.17
+2025-09-09,Q3-2024,Phoenix,Business Loan,C,Mobile App,David Kim,295592,583,155642,4,Approved,3.4,2.7,109.55,Yes,21.56,5310.8
+2025-09-10,Q2-2023,Chicago,Auto Loan,A,Online Portal,James Carter,275433,515,70756,5,Approved,3.1,2.6,142.23,Yes,15.83,3633.42
+2025-09-11,Q3-2024,Houston,Auto Loan,B,Online Portal,Sarah Chen,293645,319,217373,1,Approved,3.9,3.3,30.87,Yes,23.86,5838.64
+2025-09-12,Q1-2023,New York,Mortgage,B,Online Portal,Robert Patel,299121,589,87928,1,Approved,3.1,4.5,25.57,Yes,22.81,5685.79
+2025-09-13,Q1-2023,Los Angeles,Credit Card,A,Online Portal,James Carter,242473,571,139725,4,Approved,3.6,4.3,121.26,Yes,21.05,4253.38
+2025-09-14,Q1-2023,Phoenix,Credit Card,A,Branch,Maria Lopez,403780,477,190978,15,Approved,4.2,2.6,439.31,No,9.56,3216.78
+2025-09-15,Q2-2023,Chicago,Mortgage,D,Online Portal,Maria Lopez,276022,655,163208,8,Approved,3.7,3.5,213.45,No,22.09,5081.1
+2025-09-16,Q3-2023,Chicago,Personal Loan,B,Online Portal,James Carter,165308,386,82789,3,Approved,3.6,5.0,85.49,Yes,6.71,924.35
+2025-09-17,Q2-2024,New York,Credit Card,A,Mobile App,Sarah Chen,498781,386,30111,2,Pending,3.2,4.1,54.87,Yes,17.79,7394.43
+2025-09-18,Q1-2024,Houston,Mortgage,B,Partner Referral,David Kim,469407,593,182176,6,Approved,4.0,4.9,169.58,No,14.33,5605.5
+2025-09-19,Q3-2024,Phoenix,Auto Loan,B,Branch,Sarah Chen,26821,581,141652,14,Approved,3.9,3.0,429.69,No,12.43,277.82
+2025-09-20,Q2-2023,New York,Credit Card,C,Online Portal,Maria Lopez,202912,511,188601,2,Approved,4.9,3.9,51.8,Yes,21.86,3696.38
+2025-09-21,Q2-2024,Los Angeles,Business Loan,E,Branch,Maria Lopez,188836,470,212312,18,Declined,3.6,2.6,493.73,No,8.27,1301.39
+2025-09-22,Q2-2024,New York,Auto Loan,B,Online Portal,Sarah Chen,482322,691,85384,4,Approved,4.0,4.1,122.51,Yes,11.3,4541.87
+2025-09-23,Q1-2023,Los Angeles,Credit Card,C,Mobile App,Sarah Chen,259331,523,212800,5,Under Review,4.4,2.9,158.76,Yes,23.36,5048.31
+2025-09-24,Q2-2024,New York,Business Loan,C,Mobile App,David Kim,87174,462,97295,6,Approved,4.3,4.9,169.35,No,11.91,865.2
+2025-09-25,Q3-2024,Phoenix,Business Loan,A,Mobile App,Sarah Chen,328540,533,63325,6,Pending,4.4,3.6,170.33,No,15.51,4246.38
+2025-09-26,Q3-2023,Houston,Auto Loan,A,Online Portal,James Carter,460052,582,161241,2,Approved,4.4,3.5,63.3,Yes,4.32,1656.19
